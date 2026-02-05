@@ -1,0 +1,406 @@
+[
+  {
+    "Column1": "যদি আপুনি বিধায়ক হিচাপে নিজৰ নিৰ্বাচিত দলৰ পৰা কোনো নেতাক বাছি ল’ব লগা হয়, তেন্তে আপুনি কাক বাছি ল’ব? [If you had to choose a leader from your chosen party as an MLA, who would you choose?] (vi_mla_choice_followup_for_koibhi)",
+    "Column2": "vi_mla_choice_followup_for_koibhi",
+    "Column3": 1,
+    "Column4": "Yes",
+    "Input": "vi_mla_choice_followup_for_koibhi",
+    "Column8": "vi_mla_choice_followup_for_koibhi_validation",
+    "Column11": "vi_mla_choice_followup_for_koibhi_actual",
+    "Column13": "Asked Right\nMismatch\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -AIUDF\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -more than one party/one candidate\nPrompting AITC\nPrompting AIUDF\nPrompting BJP\nPrompting INC\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "যদি আপুনি বাছি লোৱা নেতাজনে, নিজৰ দলৰ পৰা টিকট নাপায় আৰু উপ-নিৰ্বাচনত থিয় নহয় তেন্তে আপোনাৰ বিধানসভা সমষ্টিত কাক বিধায়ক হিচাপে চাব বিচাৰে? [If the leader chosen by you, does not get a ticket from his/her party and does not stand in the by-election then who do you want to see as MLA in your assembly constituency?] (second_mla_choice)",
+    "Column2": "second_mla_choice",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "second_mla_choice",
+    "Output": "second_mla_choice_question_validation",
+    "Column8": "second_mla_choice_validation",
+    "Column11": "second_mla_choice_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "13ই নভেম্বর অনুষ্ঠিত হতে যাওয়া বিধানসভা উপনির্বাচনের পর আপনার বিধানসভা কেন্দ্রে আপনি কাকে বিধানসভার সদস্য (এমএলএ) হিসাবে দেখতে চান? [Whom do you want to see as Member of Legislative Assembly (MLA) in your assembly constituency after the assembly by-elections to be held on 13th November?] (voting_intention_vs_candidate)",
+    "Column2": "voting_intention_vs_candidate",
+    "Column3": 1,
+    "Column4": "Yes",
+    "Input": "voting_intention_vs_candidate",
+    "Output": "voting_intention_vs_candidate_question_validation",
+    "Column8": "voting_intention_vs_candidate_validation",
+    "Column11": "voting_intention_vs_candidate_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading -INC\nAsked - Leading -TMC\nAsked - Leading - CPI (M)\nAsked - Leading -BSP\nAsked - Leading -AAP\nAsked - Leading -CPI\nAsked - Leading -NPP\nAsked - Leading -ISF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & INC\nAsked - Leading -INC & TMC\nAsked - Leading -CPI(M) & TMC\nAsked - Leading -Others\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting INC\nPrompting TMC\nPrompting CPI (M)\nPrompting BSP\nPrompting AAP\nPrompting CPI\nPrompting NPP\nPrompting ISF\nPrompting BJP & TMC\nPrompting BJP & INC\nPrompting INC & TMC\nPrompting CPI(M) & TMC\nPrompting Others\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "আগন্তুক বিধানসভাৰ উপ-নিৰ্বাচনত কোনটো দলক ভোট দিব? [Which party will you vote for in the upcoming assembly by-elections?] (voting_intention_vs_party)",
+    "Column2": "vs_vote_now",
+    "Column3": 1,
+    "Column4": "Yes",
+    "Input": "voting_intention_vs_party",
+    "Output": "vs_vote_now_question_validation",
+    "Column8": "vs_vote_now_validation",
+    "Column11": "vs_vote_now_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "ভাৰতীয় জনতা পাৰ্টি (বিজেপি), কংগ্ৰেছ (আইএনচি), আসোম গানো পৰিষদ (অগপ) আৰু অল ইণ্ডিয়া ইউনাইটেড ডেম’ক্ৰেটিক ফ্ৰণ্ট (এআইইউডিএফ)ৰ বাহিৰে যদি আন দল যেনে তৃণমূল কংগ্ৰেছ (টিএমচি), বডোলেণ্ড পিপলছ ফ্ৰণ্ট (বিপিএফ), আসোম জাতীয় পৰিষদ (AJP), ইউনাইটেড পিপলছ পাৰ্টি লিবাৰেল (UPPL) আদিয়েও আপোনাৰ বিধানসভা সমষ্টিৰ পৰা প্ৰাৰ্থী দাখিল কৰে, তেন্তে কোনটো দলক ভোট দিব? [If apart from Bharatiya Janata Party (BJP), Congress (INC), Asom Gano Parished (AGP) and All India United Democratic Front (AIUDF), other parties like Trinamool Congress (TMC), Bodoland People's Front (BPF), Asom Jatiya Parishad (AJP), United People's Party Liberal (UPPL) etc. also field candidates from your assembly constituency, then which party will you vote for?] (voting_intention_ls_alt_party)",
+    "Column2": "voting_intention_ls_alt_party",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "voting_intention_ls_alt_party",
+    "Output": "voting_intention_ls_alt_party_question_validation",
+    "Column8": "voting_intention_ls_alt_party_validation",
+    "Column11": "voting_intention_ls_alt_party_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "নিৰ্বাচনৰ সময় ওচৰ চাপি অহাৰ লগে লগে যদি আপোনাৰ অঞ্চল/গাঁৱৰ পৰা পাৰ্টী ১, পাৰ্টি ২, পাৰ্টি ৩ আৰু পাৰ্টি ৪ ৰ বাহিৰে আন কোনো শক্তিশালী প্ৰাৰ্থী থিয় দিয়ে, তেন্তে আপুনি তেওঁলোকক ভোট দিয়াৰ সম্ভাৱনা কিমান? [As the election approaches, if a strong candidate other than from Party 1, Party 2, Party 3 and Party 4 stands from your area/village, how likely are you to vote for them?] (voting_intention_vs_alt_party_2)",
+    "Column2": "voting_intention_vs_alt_party_2",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "voting_intention_vs_alt_party_2",
+    "Output": "voting_intention_vs_alt_party_2_question_validation",
+    "Column8": "voting_intention_vs_alt_party_2_validation",
+    "Column11": "voting_intention_vs_alt_party_2_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "নিৰ্বাচন ওচৰ চাপি অহাৰ লগে লগে যদি আপোনাৰ জাতি বা সম্প্ৰদায়ৰ কোনো শক্তিশালী প্ৰাৰ্থী থিয় দিয়ে, তেন্তে দল ১, দল ২, দল ৩, আৰু দল ৪ বাদ দি আপুনি তেওঁলোকক ভোট দিয়াৰ সম্ভাৱনা কিমান? [As elections approach, if a strong candidate from your caste or community stands, apart from Party 1, Party 2, Party 3, and Party 4, how likely are you to vote for them?] (voting_intention_vs_alt_party_3)",
+    "Column2": "voting_intention_vs_alt_party_3",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "voting_intention_vs_alt_party_3",
+    "Output": "voting_intention_vs_alt_party_3_question_validation",
+    "Column8": "voting_intention_vs_alt_party_3_validation",
+    "Column11": "voting_intention_vs_alt_party_3_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "যদি <সাংসদ জনৰ দল>এ আপোনাৰ সমষ্টিৰ বৰ্তমানৰ সাংসদ <প্ৰাৰ্থীৰ নাম> সলনি লোকসভা নিৰ্বাচনত অন্য কোনো প্ৰাৰ্থীক প্ৰাৰ্থীত্ব প্ৰদান কৰে- তেনেহ'লে আপুনি কাক সাংসদ হিচাপে নিৰ্বাচিত হোৱাটো বিচাৰে? [If replaces your current (MP) and gives a ticket to another candidate for Lok Sabha elections - then who would you like to see as Member of Parliament (MP)] (anti_incumbency_vs_mla)",
+    "Column2": "anti_incumbency_vs_mla",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "anti_incumbency_vs_mla",
+    "Output": "anti_incumbency_vs_mla_question_validation",
+    "Column8": "anti_incumbency_vs_mla_validation",
+    "Column11": "anti_incumbency_vs_mla_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "যদি {বিজেপি}য়ে লোকসভা নিৰ্বাচনৰ বাবে <প্ৰাৰ্থীৰ নাম>ক (সাংসদ) পদৰ প্ৰাৰ্থী হিচাপে ঘোষণা কৰে - তেনেহ'লে আপুনি কাক সাংসদ হিচাপে চাব বিচাৰে? [If {BJP} declares as (MP) candidate for Lok Sabha elections - then who would you like to see as Member of Parliament (MP)?] (candidate_testing_bjp_1_vs)",
+    "Column2": "candidate_testing_bjp_1_vs",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "candidate_testing_bjp_1_vs",
+    "Output": "candidate_testing_bjp_1_vs_question_validation",
+    "Column8": "candidate_testing_bjp_1_vs_validation",
+    "Column11": "candidate_testing_bjp_1_vs_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "যদি {বিজেপি}য়ে লোকসভা নিৰ্বাচনৰ বাবে <প্ৰাৰ্থীৰ নাম>ক (সাংসদ) পদৰ প্ৰাৰ্থী হিচাপে ঘোষণা কৰে - তেনেহ'লে আপুনি কাক সাংসদ হিচাপে চাব বিচাৰে? [If {BJP} declares as (MP) candidate for Lok Sabha elections - then who would you like to see as Member of Parliament (MP)?] (candidate_testing_bjp_2_vs)",
+    "Column2": "candidate_testing_bjp_2_vs",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "candidate_testing_bjp_2_vs",
+    "Output": "candidate_testing_bjp_2_vs_question_validation",
+    "Column8": "candidate_testing_bjp_2_vs_validation",
+    "Column11": "candidate_testing_bjp_2_vs_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "যদি <বিজেপিৰ বাহিৰে অন্য কোনো দলৰ নাম>এ লোকসভা নিৰ্বাচনৰ বাবে {প্ৰাৰ্থীৰ নাম}ক সাংসদ পদৰ প্ৰাৰ্থী হিচাপে ঘোষণা কৰে তেনেহ'লে আপুনি কাক সাংসদ হিচাপে নিৰ্বাচিত হোৱাটো বিচাৰে? [If declares {candidate name} as (MP) candidate for Lok Sabha elections then who would you like to see as Member of Parliament (MP)?] (candidate_testing_nonbjp_1_vs)",
+    "Column2": "candidate_testing_nonbjp_1_vs",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "candidate_testing_nonbjp_1_vs",
+    "Output": "candidate_testing_nonbjp_1_vs_question_validation",
+    "Column8": "candidate_testing_nonbjp_1_vs_validation",
+    "Column11": "candidate_testing_nonbjp_1_vs_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "যদি <বিজেপিৰ বাহিৰে অন্য কোনো দলৰ নাম>এ লোকসভা নিৰ্বাচনৰ বাবে {প্ৰাৰ্থীৰ নাম}ক সাংসদ পদৰ প্ৰাৰ্থী হিচাপে ঘোষণা কৰে তেনেহ'লে আপুনি কাক সাংসদ হিচাপে নিৰ্বাচিত হোৱাটো বিচাৰে? [If declares {candidate name} as (MP) candidate for Lok Sabha elections then who would you like to see as Member of Parliament (MP)?] (candidate_testing_nonbjp_2_vs)",
+    "Column2": "candidate_testing_nonbjp_2_vs",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "candidate_testing_nonbjp_2_vs",
+    "Output": "candidate_testing_nonbjp_2_vs_question_validation",
+    "Column8": "candidate_testing_nonbjp_2_vs_validation",
+    "Column11": "candidate_testing_nonbjp_2_vs_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "যদি প্ৰাৰ্থীৰ নাম (প্ৰাৰ্থীৰ পৰিচয়), <যিকোনো এটা দলৰ নাম>ৰ টিকটত সাংসদ পদৰ বাবে প্ৰতিদ্বন্দিতা কৰে - তেনেহ'লে আপুনি কাক সাংসদ হিচাপে চাব বিচাৰে? [Icandidate name (candidate intro), contests for (MP) on ticket - then who would you like to see as Member of Parliament (MP)?] (scoq_1_vs)",
+    "Column2": "scoq_1_vs",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "scoq_1_vs",
+    "Output": "scoq_1_vs_question_validation",
+    "Column8": "scoq_1_vs_validation",
+    "Column11": "scoq_1_vs_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "যদি প্ৰাৰ্থীৰ নাম (প্ৰাৰ্থীৰ পৰিচয়), <যিকোনো এটা দলৰ নাম>ৰ টিকটত সাংসদ পদৰ বাবে প্ৰতিদ্বন্দিতা কৰে - তেনেহ'লে আপুনি কাক সাংসদ হিচাপে চাব বিচাৰে? [Icandidate name (candidate intro), contests for (MP) on ticket - then who would you like to see as Member of Parliament (MP)?] (scoq_2_vs)",
+    "Column2": "scoq_2_vs",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "scoq_2_vs",
+    "Output": "scoq_2_vs_question_validation",
+    "Column8": "scoq_2_vs_validation",
+    "Column11": "scoq_2_vs_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "যদি (বিজেপি)য়ে <বিজেপিৰ বাহিৰে অন্য কোনো দলৰ নেতা> [প্ৰাৰ্থীৰ নাম] লোকসভা নিৰ্বাচনৰ বাবে সাংসদ প্ৰাৰ্থী হিচাপে ঘোষণা কৰে, তেন্তে আপুনি কাক সাংসদ হিচাপে নিৰ্বাচিত হোৱাটো বিচাৰে? [If (BJP) declares {BSP} leader [candidate name] as its (MP) candidate for Lok Sabha elections, then whom would you like to see as Member of Parliament (MP)?] (poaching_into_1_vs)",
+    "Column2": "poaching_into_1_vs",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "poaching_into_1_vs",
+    "Output": "poaching_into_1_vs_question_validation",
+    "Column8": "poaching_into_1_vs_validation",
+    "Column11": "poaching_into_1_vs_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "যদি (বিজেপি)য়ে <বিজেপিৰ বাহিৰে অন্য কোনো দলৰ নেতা> [প্ৰাৰ্থীৰ নাম] লোকসভা নিৰ্বাচনৰ বাবে সাংসদ প্ৰাৰ্থী হিচাপে ঘোষণা কৰে, তেন্তে আপুনি কাক সাংসদ হিচাপে নিৰ্বাচিত হোৱাটো বিচাৰে? [If (BJP) declares {BSP} leader [candidate name] as its (MP) candidate for Lok Sabha elections, then whom would you like to see as Member of Parliament (MP)?] (poaching_into_2_vs)",
+    "Column2": "poaching_into_2_vs",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "poaching_into_2_vs",
+    "Output": "poaching_into_2_vs_question_validation",
+    "Column8": "poaching_into_2_vs_validation",
+    "Column11": "poaching_into_2_vs_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "যদি <বিজেপিৰ বাহিৰে দলৰ নেতাৰ নাম>এ নিৰ্দলীয় বা অন্য কোনো দলৰ সাংসদ পদৰ প্ৰাৰ্থী হিচাপে প্ৰতিদ্বন্দিতা কৰে, তেন্তে আপুনি কাক সাংসদ হিচাপে নিৰ্বাচিত হোৱাটো বিচাৰিব? [If party leader candidate name, contests for (MP) as an Independent (IND)/XYZ Party, contests the Lok Sabha elections, then who would you like to see as Member of Parliament (MP)?] (reverse_poaching_1_vs)",
+    "Column2": "reverse_poaching_1_vs",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "reverse_poaching_1_vs",
+    "Output": "reverse_poaching_1_vs_question_validation",
+    "Column8": "reverse_poaching_1_vs_validation",
+    "Column11": "reverse_poaching_1_vs_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "যদি <বিজেপিৰ বাহিৰে দলৰ নেতাৰ নাম>এ নিৰ্দলীয় বা অন্য কোনো দলৰ সাংসদ পদৰ প্ৰাৰ্থী হিচাপে প্ৰতিদ্বন্দিতা কৰে, তেন্তে আপুনি কাক সাংসদ হিচাপে নিৰ্বাচিত হোৱাটো বিচাৰিব? [If party leader candidate name, contests for (MP) as an Independent (IND)/XYZ Party, contests the Lok Sabha elections, then who would you like to see as Member of Parliament (MP)?] (reverse_poaching_2_vs)",
+    "Column2": "reverse_poaching_2_vs",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "reverse_poaching_2_vs",
+    "Output": "reverse_poaching_2_vs_question_validation",
+    "Column8": "reverse_poaching_2_vs_validation",
+    "Column11": "reverse_poaching_2_vs_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "আপোনাৰ প্ৰাক্তন বিধায়ক (বিধায়ক নাম) জানেনে? [Do you know your former MLA (MLA Name)?] (mla_awareness)",
+    "Column2": "mla_awareness",
+    "Column3": 1,
+    "Column4": "Yes",
+    "Input": "mla_awareness",
+    "Column8": "mla_awareness_validation",
+    "Column11": "mla_awareness_actual",
+    "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+  },
+
+  {
+    "Column1": "আপোনাৰ প্ৰাক্তন বিধায়ক (বিধায়ক নাম)ৰ প্ৰদৰ্শনত আপুনি কিমান সন্তুষ্ট বা অসন্তুষ্ট? [How satisfied or dissatisfied are you with the performance of your former MLA (MLA Name)?] DO NOT READ THE OPTIONS (mla_satisfaction)",
+    "Column2": "mla_satisfaction",
+    "Column3": 1,
+    "Column4": "Yes",
+    "Input": "mla_satisfaction",
+    "Column8": "mla_satisfaction_validation",
+    "Column11": "mla_satisfaction_actual",
+    "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+  },
+
+  {
+    "Column1": "ভাৰতীয় জনতা পাৰ্টি (বিজেপি), কংগ্ৰেছ (আইএনচি), আসোম গানো পৰিষদ (অগপ) আৰু অল ইণ্ডিয়া ইউনাইটেড ডেম’ক্ৰেটিক ফ্ৰণ্ট (এআইইউডিএফ)ৰ বাহিৰে যদি আন দল যেনে তৃণমূল কংগ্ৰেছ (টিএমচি), বডোলেণ্ড পিপলছ ফ্ৰণ্ট (বিপিএফ), আসোম জাতীয় পৰিষদ (এজেপি), ইউনাইটেড পিপলছ পাৰ্টি লিবাৰেল (ইউ পি পি এল) আদিয়েও আপোনাৰ বিধানসভা সমষ্টিৰ পৰা প্ৰাৰ্থী দাখিল কৰে, তেন্তে আপুনি কাক বিধায়ক হিচাপে চাব বিচাৰিব? [If apart from Bharatiya Janata Party (BJP), Congress (INC), Asom Gano Parished (AGP) and All India United Democratic Front (AIUDF), other parties like Trinamool Congress (TMC), Bodoland People's Front (BPF), Asom Jatiya Parishad (AJP), United People's Party Liberal (UPPL) etc. also field candidates from your assembly constituency, then whom would you like to see as MLA?] (voting_intention_vs_alt_candidate)",
+    "Column2": "voting_intention_vs_alt_candidate",
+    "Column3": 1,
+    "Column4": "Yes",
+    "Input": "voting_intention_vs_alt_candidate",
+    "Output": "voting_intention_vs_alt_candidate_question_validation",
+    "Column8": "voting_intention_vs_alt_candidate_validation",
+    "Column11": "voting_intention_vs_alt_candidate_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "নিৰ্বাচন ওচৰ চাপি অহাৰ লগে লগে যদি আপোনাৰ জাতি বা সম্প্ৰদায়ৰ কোনো শক্তিশালী প্ৰাৰ্থী থিয় দিয়ে, তেন্তে দল ১, দল ২, দল ৩, আৰু দল ৪ বাদ দি আপুনি তেওঁলোকক ভোট দিয়াৰ সম্ভাৱনা কিমান? [As elections approach, if a strong candidate from your caste or community stands, apart from Party 1, Party 2, Party 3, and Party 4, how likely are you to vote for them?] (voting_intention_vs_alt_party_1)",
+    "Column2": "voting_intention_vs_alt_party_1",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "voting_intention_vs_alt_party_1",
+    "Output": "voting_intention_vs_alt_party_1_question_validation",
+    "Column8": "voting_intention_vs_alt_party_1_validation",
+    "Column11": "voting_intention_vs_alt_party_1_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading -AITC\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI (M)\nAsked - Leading -BJP & INC\nAsked - Leading -BJP & AIUDF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & CPI (M)\nAsked - Leading -INC & CPI (M)\nAsked - Leading -TMC & AIUDF\nAsked - Leading -AIUDF + INC Alliance\nAsked - Leading -INC+ AITC Alliance\nAsked - Leading -BJP + AGP + UPPL Alliance\nAsked - Leading -INC + AJP + RD + AAP Alliance\nAsked - Leading -BPF + BJP + UPPL Alliance\nAsked - Leading -BPF + INC Alliance\nAsked - Leading -NDA\nAsked - Leading -UPA\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting AITC\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI (M)\nPrompting BJP & INC\nPrompting BJP & AIUDF\nPrompting BJP & TMC\nPrompting BJP & CPI (M)\nPrompting INC & CPI (M)\nPrompting TMC & AIUDF\nPrompting AIUDF + INC Alliance\nPrompting INC+ AITC Alliance\nPrompting BJP + AGP + UPPL Alliance\nPrompting INC + AJP + RD + AAP Alliance\nPrompting BPF + BJP + UPPL Alliance\nPrompting BPF + INC Alliance\nPrompting NDA\nPrompting UPA\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "আপনার বিধানসভা কেন্দ্রে, ভারতীয় জনতা পার্টি (বিজেপি) এবং তৃণমূল কংগ্রেস (টিএমসি) ছাড়াও, ভারতীয় জাতীয় কংগ্রেস (আইএনসি) থেকে <প্রার্থীর নাম>, ভারতের কমিউনিস্ট পার্টি (সিপিআই) থেকে <প্রার্থীর নাম> ইত্যাদিও প্রতিদ্বন্দ্বিতা করছেন। আপনার নির্বাচনী এলাকা থেকে, এমন পরিস্থিতিতে কাকে ভোট দেবেন? [In your assembly constituency, if apart from Bharatiya Janata Party (BJP) and Trinamool Congress (TMC), <Candidate Name> from Indian National Congress (INC), <Candidate Name> from Communist Party of India (CPI) etc. are also contesting from your constituency, in such situation whom will you vote for?] (voting_intention_vs_alt_party)",
+    "Column2": "voting_intention_vs_alt_party",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "voting_intention_vs_alt_party",
+    "Output": "voting_intention_vs_alt_party_question_validation",
+    "Column8": "voting_intention_vs_alt_party_validation",
+    "Column11": "voting_intention_vs_alt_party_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading -INC\nAsked - Leading -TMC\nAsked - Leading - CPI (M)\nAsked - Leading -BSP\nAsked - Leading -AAP\nAsked - Leading -CPI\nAsked - Leading -NPP\nAsked - Leading -ISF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & INC\nAsked - Leading -INC & TMC\nAsked - Leading -CPI(M) & TMC\nAsked - Leading -Others\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting INC\nPrompting TMC\nPrompting CPI (M)\nPrompting BSP\nPrompting AAP\nPrompting CPI\nPrompting NPP\nPrompting ISF\nPrompting BJP & TMC\nPrompting BJP & INC\nPrompting INC & TMC\nPrompting CPI(M) & TMC\nPrompting Others\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "যিহেতু আপুনি কোনটো দলক ভোট দিছিল মনত ৰাখিব নোৱাৰে, তেন্তে আপুনি কোনটো দলক ভোট দিয়াৰ সম্ভাৱনা আটাইতকৈ বেছি? (বা আপোনাৰ পৰিয়ালৰ সদস্য বা চুবুৰীয়াসকলে ভোট দিয়া দলটো কি হব পাৰে?) [Since you can't remember which party you voted for, can you tell us which party you are most likely to have voted for? (Or the party your family members or neighbours might have voted for?)] (vs_past_cant_remember_followup)",
+    "Column2": "vs_past_cant_remember_followup",
+    "Column3": 1,
+    "Column4": "Yes",
+    "Input": "vs_past_party",
+    "Output": "vs_past_party_question_validation",
+    "Column8": "vs_past_party_validation",
+    "Column11": "vs_past_party_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading -INC\nAsked - Leading -TMC\nAsked - Leading - CPI (M)\nAsked - Leading -BSP\nAsked - Leading -AAP\nAsked - Leading -CPI\nAsked - Leading -NPP\nAsked - Leading -ISF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & INC\nAsked - Leading -INC & TMC\nAsked - Leading -CPI(M) & TMC\nAsked - Leading -Others\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting INC\nPrompting TMC\nPrompting CPI (M)\nPrompting BSP\nPrompting AAP\nPrompting CPI\nPrompting NPP\nPrompting ISF\nPrompting BJP & TMC\nPrompting BJP & INC\nPrompting INC & TMC\nPrompting CPI(M) & TMC\nPrompting Others\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "আপুনি {{AC Name}} সমষ্টিৰ ভোটাৰ নেকি? অসমৰ ভোটাৰ আইডি কাৰ্ড আছে নেকি? [Are you a voter of {{AC Name}} constituency? Do you have a Voter ID Card of Assam?]  (voter_id)",
+    "Column2": "voter_id",
+    "Column3": 1,
+    "Column4": "Yes",
+    "Input": "voter_id",
+    "Output": "voter_id_question_validation",
+    "Column8": "voter_id_validation",
+    "Column9": "voter_id_validation_1",
+    "Column10": "voter_id_validation_2",
+    "Column11": "voter_id_actual",
+    "Validation": "Asked Right\n Not Audible - Agent did not ask the question",
+    "Column13": "Asked Right\nNot Audible - No response \nMismatch",
+    "Column14": "Voter Id not available but age more than 18 yr\nVoter Id not available due to age less than 18 yr\nNot belong to that State/Vidhan Sabha/Lok Sabha",
+    "Column16": "If Mismatch selected in Answer Validation Column Options"
+  },
+
+  {
+    "Column1": "বিগত ২৫ বছৰত অসমত ৩ গৰাকী লোক মুখ্যমন্ত্ৰী হৈছে। যদি আপুনি এনে এখন চৰকাৰ বাছনি কৰিব লগা হয় যিয়ে আপোনাৰ মতে সৰ্বশ্ৰেষ্ঠ কাম কৰিছে, তেন্তে আপুনি কাক বাছনি কৰিব? [There have been 3 Chief Ministers in the state of Assam in the last 25 years. If you had to choose a government that you think has done the best job, who would you choose?] (party_led_development_state)",
+    "Column2": "party_led_development_state",
+    "Column3": 1,
+    "Column4": "Yes",
+    "Input": "party_led_development_state",
+    "Output": "party_led_development_state_question_validation",
+    "Column8": "party_led_development_state_validation",
+    "Column9": "party_led_development_state_validation_1",
+    "Column10": "party_led_development_state_validation_2",
+    "Column11": "party_led_development_state_actual",
+    "Validation": "Not Audible - Agent did not ask the question\nAsked Right\nAsked with some word Changes\nAsked - different words or in own words\nPartially Question Asked\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI\nAsked - Leading -AJP\nAsked - Leading -CPI(M)\nAsked - Leading -AITC\nAsked - Leading -RD\nAsked - Leading -CPI(ML)(L)\nAsked - Leading -RD + AJP + Left Front Alliance\nAsked - Leading -NDA Alliance (BJP + AGP + UPPL)\nAsked - Leading -Others\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Mismatch\nNot Audible - No response\nRespondent answer without Prompting\nRespondent answer after Prompting",
+    "Column14": "Yes - No Prompting Done\nRespondent says Modi\nRespondent says Rahul Gandhi\nRespondent says Himanta Biswa Sarma\nRespondent says Shri Sarbananda Sonowal \nRespondent says Shri Tarun Gogoi\nRespondent says BJP\nRespondent says INC\nRespondent says AIUDF\nRespondent says AGP\nRespondent says UPPL\nRespondent says BPF\nRespondent says CPI(M)\nRespondent says CPI\nRespondent says AJP\nRespondent says AITC\nRespondent says RD\nRespondent says CPI(ML)(L)\nRespondent says RD + AJP + Left Front Alliance\nRespondent says NDA Alliance (BJP + AGP + UPPL)",
+    "Column15": "Prompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI\nPrompting CPI(M)\nPrompting AJP\nPrompting AITC\nPrompting RD\nPrompting CPI(ML)(L)\nPrompting RSP\nPrompting BJP & INC\nPrompting BJP & TMC\nPrompting  RD + AJP + Left Front Alliance\nPrompting  NDA Alliance (BJP + AGP + UPPL)\nPrompting more than two Party/Candidate/CM name\nPrompting Shri Tarun Gogoi\nPrompting  Himanta Biswa Sarma\nPrompting Modi\nPrompting Rahul Gandhi\nPrompting Shri Sarbananda Sonowal \nPrompting - Others Party",
+    "Column16": "If Selected as Answer Validation option as (Respondent answer without Prompting) Then Answer  Validation Options 1 should Open\n\nIf Selected as Answer Validation option as (Respondent answer after listening option) Then Answer  Validation Options 2 should Open\n"
+  },
+
+  {
+    "Column1": "২০২৬ চনৰ বিধানসভা (বিধানসভা) নিৰ্বাচনৰ পিছত কোনটো দলৰ চৰকাৰ চাব বিচাৰে? [Which party's government do you want to see after the 2026 assembly (Vidhan Sabha) elections?] DO NOT READ THE OPTIONS [Note:- বিকল্পবোৰ পঢ়িব নালাগে।] (winner_perception_state)",
+    "Column2": "winner_perception_state",
+    "Column3": 1,
+    "Column4": "Yes",
+    "Input": "winner_perception_state",
+    "Output": "winner_perception_state_question_validation",
+    "Column8": "winner_perception_state_validation",
+    "Column11": "winner_perception_state_actual",
+    "Validation": "Not Audible - Agent did not ask the question\nAsked Right\nAsked with some word Changes\nAsked - different words or in own words\nPartially Question Asked\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI\nAsked - Leading -AJP\nAsked - Leading -CPI(M)\nAsked - Leading -AITC\nAsked - Leading -RD\nAsked - Leading -CPI(ML)(L)\nAsked - Leading -RD + AJP + Left Front Alliance\nAsked - Leading -NDA Alliance (BJP + AGP + UPPL)\nAsked - Leading -Others\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Yes - No Prompting Done\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI\nPrompting AJP\nPrompting CPI(M)\nPrompting AITC\nPrompting RD\nPrompting CPI(ML)(L)\nPrompting RD + AJP + Left Front Alliance\nPrompting NDA Alliance (BJP + AGP + UPPL)\nPrompting INDIA Alliance\nPrompting more than two Party/Candidate/CM name\nPrompting Himanta Biswa Sarma\nPrompting Modi\nPrompting Rahul Gandhi\nPrompting Shri Sarbananda Sonowal \nPrompting Shri Tarun Gogoi\nPrompting Others\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "আপোনাৰ বিধানসভা (বিধান সভা) সমষ্টিত কাক বিধায়ক হিচাপে চাব বিচাৰে? [Whom would you like to see as MLA in your assembly (Vidhan Sabha) constituency?] (mla_perception)",
+    "Column2": "mla_perception",
+    "Column3": 1,
+    "Column4": "Yes",
+    "Input": "mla_perception",
+    "Output": "mla_perception_question_validation",
+    "Column8": "mla_perception_validation",
+    "Column11": "mla_perception_actual",
+    "Validation": "Not Audible - Agent did not ask the question\nAsked Right\nAsked with some word Changes\nAsked - different words or in own words\nPartially Question Asked\nAsked - Leading -BJP\nAsked - Leading -INC\nAsked - Leading -AIUDF\nAsked - Leading -AGP\nAsked - Leading -UPPL\nAsked - Leading -BPF\nAsked - Leading -CPI\nAsked - Leading -AJP\nAsked - Leading -CPI(M)\nAsked - Leading -AITC\nAsked - Leading -RD\nAsked - Leading -CPI(ML)(L)\nAsked - Leading -RD + AJP + Left Front Alliance\nAsked - Leading -NDA Alliance (BJP + AGP + UPPL)\nAsked - Leading -Others\nAsked - Leading -more than one party/one candidate",
+    "Column13": "Yes - No Prompting Done\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI\nPrompting AJP\nPrompting CPI(M)\nPrompting AITC\nPrompting RD\nPrompting CPI(ML)(L)\nPrompting RD + AJP + Left Front Alliance\nPrompting NDA Alliance (BJP + AGP + UPPL)\nPrompting INDIA Alliance\nPrompting more than two Party/Candidate/CM name\nPrompting Himanta Biswa Sarma\nPrompting Modi\nPrompting Rahul Gandhi\nPrompting Shri Sarbananda Sonowal \nPrompting Shri Tarun Gogoi\nPrompting Others\nPrompting more than one party/one candidate"
+  },
+
+  {
+    "Column1": "এই দলটোক ভোট দিয়াৰ আপোনাৰ সিদ্ধান্ত ফাইনেল নে নিৰ্বাচন ওচৰ চাপি অহাৰ লগে লগে ই সলনি হ’ব পাৰে? [Is your decision to vote for this party final or can it change as the elections approach?] READ ALL THE OPTION [Note:- সকলো বিকল্প ভালদৰে পঢ়ক] (voting_intention_confirmation)",
+    "Column2": "voting_intention_confirmation",
+    "Column3": 1,
+    "Column4": "Yes",
+    "Input": "voting_intention_confirmation",
+    "Column8": "voting_intention_confirmation_validation",
+    "Column11": "voting_intention_confirmation_actual",
+    "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+  },
+
+  {
+    "Column1": "Audio Inconsistency",
+    "Column2": "audio_inconsistency",
+    "Column4": "Yes",
+    "Column8": "flag_3",
+    "Column13": "Neither Respondent's nor Surveyor's voice is there\nOnly Surveyor's Voice Audible\nOnly surveyor & respondent voice are audible\nOverlapping the respondents voice/response\nMore than one interview going on in background\nTwo or more than two Surveyor's voice audible but Conversation is not matching with Questionnaire\nAll Ok "
+  },
+
+  {
+    "Column1": "Number of Speakers",
+    "Column2": "number_of_speakers",
+    "Column4": "Yes",
+    "Column8": "number_of_speakers",
+    "Column13": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10"
+  },
+
+  {
+    "Column1": "এতিয়ালৈকে আমি আপোনাৰ লগত ব্যক্তিগত তথ্যৰ বিষয়ে কথা পাতিছো। আগন্তুক কিছুমান প্ৰশ্নত আমি নিৰ্বাচন সম্পৰ্কীয় বিষয়, ৰাজনৈতিক দল আৰু নেতাৰ বিষয়ে আলোচনা কৰিম। আপোনাৰ সকলো উত্তৰ সম্পূৰ্ণ গোপনীয় হৈ থাকিবI [Till now we have talked to you about personal information. In some of the upcoming questions, we will talk about election related issues, political parties and leaders. All your answers will remain completely confidential.] (transistion)",
+    "Column2": "transistion",
+    "Column3": 1,
+    "Column4": "Yes",
+    "Input": "transistion",
+    "Column8": "transistion",
+    "Column11": "transistion",
+    "Column13": "Yes - Perfect change from profiling to probing\nYes - Not Perfect change from profiling to probing\nPrompting State Gov Name\nPrompting Central Gov Name\nNot Audible - Agent did not ask the question"
+  }
+]

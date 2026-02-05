@@ -1,0 +1,456 @@
+{
+  "Column Mapping": [
+    {
+      "Column1": "Question Text",
+      "Column2": "tag",
+      "Column3": "Question Visible",
+      "Column4": "To be audited",
+      "Input": "Input Column from DIU",
+      "Column6": "Question Input From DIU",
+      "Output": "Question Validation Column",
+      "Column8": "Answer  Validation Column",
+      "Column9": "Answer  Validation Column 1",
+      "Column10": "Answer  Validation Column 2",
+      "Column11": "Actual Column",
+      "Validation": "Question Validation Column Options",
+      "Column13": "Answer  Validation Column Options",
+      "Column14": "Answer  Validation Options 1",
+      "Column15": "Answer  Validation Options 2",
+      "Column16": "Condition"
+    },
+
+    {
+      "Column1": "নিজৰ বিধানসভা (বিধান সভা) সমষ্টি নিৰ্বাচন কৰক [Select your Assembly (Vidhan Sabha) Constituency] (ac_name)",
+      "Column2": "ac_name",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "ac_name",
+      "Column8": "ac_name_validation",
+      "Column11": "ac_name_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+
+    {
+      "Column1": "আপোনাৰ নাম কি? [What is your full name ?] (full name)",
+      "Column2": "full_name",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "full_name",
+      "Column8": "full_name_validation",
+      "Column11": "full_name_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+
+    {
+      "Column1": "উত্তৰদাতাৰ লিংগ প্ৰৱেশ কৰক [Enter the gender of the respondent] (Do Not Ask) [Note:- এই প্ৰশ্নটো নকৰিব।] (gender)",
+      "Column2": "gender",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "gender",
+      "Column8": "gender_validation",
+      "Column11": "gender_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+
+    {
+      "Column1": "আপোনাৰ মোবাইল নম্বৰটো কওক (বিঃদ্ৰঃ যদি উত্তৰদাতাই তেওঁলোকৰ নম্বৰ নিদিয়ে, তেন্তে স্পষ্ট কৰক যে সেয়া কেৱল আমাৰ জৰীপৰ কাম নিশ্চিত কৰাৰ বাবেহে আৰু আপোনাৰ নম্বৰটো গোপনীয় ৰখা হ’ব।)। [ Tell your mobile number (Note: If Respondent does not give their number, then clarify that it is only for confirmation of our survey work and your number will be kept confidential.).] (phone_no)",
+      "Column2": "phone_no",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "phone_no",
+      "Column8": "phone_number_validation",
+      "Column11": "phone_no_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+
+    {
+      "Column1": "আপোনাৰ বয়স কিমান? (১৮ বছৰৰ ওপৰৰ ভোটাৰৰ বয়সহে পূৰণ কৰক)। [How old are you? (Fill only the age of voters above 18) ] (age)",
+      "Column2": "age",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "age",
+      "Column8": "age_validation",
+      "Column11": "age_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+
+    {
+      "Column1": "তলৰ কোনটো জাতিৰ আপুনি অন্তৰ্গত? [Which of the following castes do you belong to?] (caste)",
+      "Column2": "caste",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "caste",
+      "Column8": "caste_validation",
+      "Column11": "caste_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+
+    {
+      "Column1": "আগন্তুক প্ৰশ্নসমূহত আমি আপোনাৰ সৈতে ৰাজনৈতিক বিষয়সমূহৰ ওপৰত আলোচনা কৰিম। আপোনাৰ আৰু আপোনাৰ পৰিয়ালৰ দৈনন্দিন জীৱনৰ কথা মনত ৰাখি আপোনাৰ মতে বা কি কি সমস্যা আগন্তুক বিধানসভা (বিধানসভা) নিৰ্বাচনৰ ডাঙৰ বিষয় হ’ব লাগে ? [In the upcoming questions, we will discuss political issues with you. Keeping in mind you and your family’s daily life, what are the problems which according to you should be or are the major issues of the upcoming assembly (Vidhan Sabha) elections? ] DO NOT READ THE OPTIONS [Note:- বিকল্পবোৰ পঢ়িব নালাগে।] NOTE:- Multiple Choice Questions [এই প্ৰশ্নৰ বাবে এটাতকৈ অধিক বিকল্প নিৰ্বাচন কৰিব পাৰি] (major_problems)",
+      "Column2": "major_problems",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "major_problems",
+      "Column8": "major_problems_validation",
+      "Column11": "major_problems_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+
+    {
+      "Column1": "আপোনাৰ মতে, 2026 চনৰ বিধানসভা নিৰ্বাচনৰ পিছত বৰ্তমান শাসনাধিষ্ঠ দলটো অব্যাহত থাকিলে ভাল হ'বনে, নাইবা শাসনাধিষ্ঠ দলত পৰিৱৰ্তন অহাটোৱে ভাল হ'ব? [Do you think it will be better if the current ruling party continues after the 2026 Assembly elections or will it be better if there is a change in the ruling party?] (state_govt_change_1)",
+      "Column2": "state_govt_change_1",
+      "Column3": 0,
+      "Column4": "Yes",
+      "Input": "state_govt_change_1",
+      "Output": "state_govt_change_1_question_validation",
+      "Column8": "state_govt_change_1_validation",
+      "Column9": "state_govt_change_1_validation_1",
+      "Column10": "state_govt_change_1_validation_2",
+      "Column11": "state_govt_change_1_actual",
+      "Validation": "Not Audible - Agent did not ask the question\nAsked Right\n২০২৬ চনৰ বিধানসভা নিৰ্বাচনৰ পাছত আপুনি এই চৰকাৰখনক পুনৰ ৰাজ্যখনত দেখিবলৈ বিচাৰেনে? (After the 2026 assembly elections in Assamr, do you want to see this government in the state?)\n২০২৬ চনৰ অসম বিধানসভা নিৰ্বাচনৰ পাছত আপুনি রাজ্যত পুনৰ একেই চৰকাৰে শাসন চলাবলৈ বিচাৰে নেকি? (After the 2026 assembly elections in Assam, do you want to see the same government running in the state?)\n২০২৬ চনৰ অসম বিধানসভা নিৰ্বাচনৰ পাছত আপুনি রাজ্যত কেৱল NDA চৰকাৰে শাসন চলাবলৈ বিচাৰে নেকি? (After the 2026 assembly elections in Assam, do you want to see only the NDA government in the state government?)\n২০২৬ চনৰ অসম বিধানসভা নিৰ্বাচনৰ পাছত আপুনি রাজ্যত বিজেপি নাৱে ফুলৰ চৰকাৰে শাসন চলাবলৈ বিচাৰে নেকি? (After the 2026 assembly elections in Assam, do you want to see BJP or Phool's government in the state government?)\n২০২৬ চনৰ অসম বিধানসভা নিৰ্বাচনৰ পাছত আপুনি INC, TMC, না হিমন্ত বিশ্ব শৰ্মাৰ চৰকাৰে ৰাজ্যত শাসন চলাবলৈ বিচাৰে নেকি? (After the 2026 assembly elections in Assam, do you want to see the government of INCor TMC or Hemanta Biswasharma in the state government?)\nTell Like - Keep saying the name of the party you just mentioned (আপুনি বৰ্তমানে যি দলটোৰ উল্লেখ কৰিছে, অনুগ্ৰহ কৰি সেই দলটোৰ নামকৈ কৈ যোৱা।\nPartially Question Asked\nAsked - Leading -Others\nAsked - Leading -more than one party/one candidate",
+      "Column13": "Mismatch\nNot Audible - No response\nRespondent answer without Prompting\nRespondent answer after Prompting",
+      "Column14": "Yes - No Prompting Done\nRespondent says Modi\nRespondent says Rahul Gandhi\nRespondent says Himanta Biswa Sarma\nRespondent says Shri Sarbananda Sonowal \nRespondent says Shri Tarun Gogoi\nRespondent says BJP\nRespondent says INC\nRespondent says AIUDF\nRespondent says AGP\nRespondent says UPPL\nRespondent says BPF\nRespondent says CPI(M)\nRespondent says CPI\nRespondent says AJP\nRespondent says AITC\nRespondent says RD\nRespondent says CPI(ML)(L)\nRespondent says RD + AJP + Left Front Alliance\nRespondent says NDA Alliance (BJP + AGP + UPPL)",
+      "Column15": "Prompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI\nPrompting CPI(M)\nPrompting AJP\nPrompting AITC\nPrompting RD\nPrompting CPI(ML)(L)\nPrompting RSP\nPrompting BJP & INC\nPrompting BJP & TMC\nPrompting  RD + AJP + Left Front Alliance\nPrompting  NDA Alliance (BJP + AGP + UPPL)\nPrompting more than two Party/Candidate/CM name\nPrompting Shri Tarun Gogoi\nPrompting  Himanta Biswa Sarma\nPrompting Modi\nPrompting Rahul Gandhi\nPrompting Shri Sarbananda Sonowal \nPrompting - Others Party",
+      "Column16": "If Selected as Answer Validation option as (Respondent answer without Prompting) Then Answer  Validation Options 1 should Open\n\nIf Selected as Answer Validation option as (Respondent answer after listening option) Then Answer  Validation Options 2 should Open\n"
+    },
+
+    {
+      "Column1": "2026 চনৰ বিধানসভা নিৰ্বাচনৰ পিছত অসমত কোন দলৰ চৰকাৰ আপুনি দেখতে বিচাৰে? [Which party's government would you like to see in Assam post the 2026 Assembly Elections?] DO NOT READ THE OPTIONS [Note:- বিকল্পবোৰ পঢ়িব নালাগে।] (state_govt_change_1)",
+      "Column2": "state_govt_change_party_1",
+      "Column3": 0,
+      "Column4": "Yes",
+      "Input": "state_govt_change_party_1",
+      "Output": "state_govt_change_party_1_question_validation",
+      "Column8": "state_govt_change_party_1_validation",
+      "Column9": "state_govt_change_party_1_validation_1",
+      "Column10": "state_govt_change_party_1_validation_2",
+      "Column11": "state_govt_change_party_1_actual",
+      "Validation": "Not Audible - Agent did not ask the question\nAsked Right\n২০২৬ চনৰ বিধানসভা নিৰ্বাচনৰ পাছত আপুনি এই চৰকাৰখনক পুনৰ ৰাজ্যখনত দেখিবলৈ বিচাৰেনে? (After the 2026 assembly elections in Assamr, do you want to see this government in the state?)\n২০২৬ চনৰ অসম বিধানসভা নিৰ্বাচনৰ পাছত আপুনি রাজ্যত পুনৰ একেই চৰকাৰে শাসন চলাবলৈ বিচাৰে নেকি? (After the 2026 assembly elections in Assam, do you want to see the same government running in the state?)\n২০২৬ চনৰ অসম বিধানসভা নিৰ্বাচনৰ পাছত আপুনি রাজ্যত কেৱল NDA চৰকাৰে শাসন চলাবলৈ বিচাৰে নেকি? (After the 2026 assembly elections in Assam, do you want to see only the NDA government in the state government?)\n২০২৬ চনৰ অসম বিধানসভা নিৰ্বাচনৰ পাছত আপুনি রাজ্যত বিজেপি নাৱে ফুলৰ চৰকাৰে শাসন চলাবলৈ বিচাৰে নেকি? (After the 2026 assembly elections in Assam, do you want to see BJP or Phool's government in the state government?)\n২০২৬ চনৰ অসম বিধানসভা নিৰ্বাচনৰ পাছত আপুনি INC, TMC, না হিমন্ত বিশ্ব শৰ্মাৰ চৰকাৰে ৰাজ্যত শাসন চলাবলৈ বিচাৰে নেকি? (After the 2026 assembly elections in Assam, do you want to see the government of INCor TMC or Hemanta Biswasharma in the state government?)\nTell Like - Keep saying the name of the party you just mentioned (আপুনি বৰ্তমানে যি দলটোৰ উল্লেখ কৰিছে, অনুগ্ৰহ কৰি সেই দলটোৰ নামকৈ কৈ যোৱা।\nPartially Question Asked\nAsked - Leading -Others\nAsked - Leading -more than one party/one candidate",
+      "Column13": "Mismatch\nNot Audible - No response\nRespondent answer without Prompting\nRespondent answer after Prompting",
+      "Column14": "Yes - No Prompting Done\nRespondent says Modi\nRespondent says Rahul Gandhi\nRespondent says Himanta Biswa Sarma\nRespondent says Shri Sarbananda Sonowal \nRespondent says Shri Tarun Gogoi\nRespondent says BJP\nRespondent says INC\nRespondent says AIUDF\nRespondent says AGP\nRespondent says UPPL\nRespondent says BPF\nRespondent says CPI(M)\nRespondent says CPI\nRespondent says AJP\nRespondent says AITC\nRespondent says RD\nRespondent says CPI(ML)(L)\nRespondent says RD + AJP + Left Front Alliance\nRespondent says NDA Alliance (BJP + AGP + UPPL)",
+      "Column15": "Prompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI\nPrompting CPI(M)\nPrompting AJP\nPrompting AITC\nPrompting RD\nPrompting CPI(ML)(L)\nPrompting RSP\nPrompting BJP & INC\nPrompting BJP & TMC\nPrompting  RD + AJP + Left Front Alliance\nPrompting  NDA Alliance (BJP + AGP + UPPL)\nPrompting more than two Party/Candidate/CM name\nPrompting Shri Tarun Gogoi\nPrompting  Himanta Biswa Sarma\nPrompting Modi\nPrompting Rahul Gandhi\nPrompting Shri Sarbananda Sonowal \nPrompting - Others Party",
+      "Column16": "If Selected as Answer Validation option as (Respondent answer without Prompting) Then Answer  Validation Options 1 should Open\n\nIf Selected as Answer Validation option as (Respondent answer after listening option) Then Answer  Validation Options 2 should Open\n"
+    },
+
+    {
+      "Column1": "আপোনাৰ বিধানসভা সমষ্টিত বিধায়ক হিচাপে কাক দেখা বিচাৰিব? [Whom do you want to see as the MLA in your assembly constituency?] (mla_choice)",
+      "Column2": "mla_choice",
+      "Column3": 0,
+      "Column4": "Yes",
+      "Input": "mla_choice",
+      "Output": "mla_choice_question_validation",
+      "Column8": "mla_choice_validation",
+      "Column9": "mla_choice_validation_1",
+      "Column10": "mla_choice_validation_2",
+      "Column11": "mla_choice_actual",
+      "Validation": "Not Audible - Agent did not ask the question\nAsked Right\nAsked Like - (আপোনাৰ বিধায়ক কোন?(Who is your MLA?)\nAsked Like - (আপোনাৰ বিধায়ক এই ব্যক্তি [ব্যক্তিৰ নাম] নে (Is this person [person's name] your MLA?)\nAsked Like - আপুনি [ব্যক্তিৰ নাম]ক বিধায়ক কৰিবলৈ বিচাৰে নে?(Do you want to make [person's name] an MLA?)\nAsked Like - Will you vote for this party {party name}? তুমি এই দলটোক কংগ্ৰেছ ভোট দিবা নে?\nTell Like - Keep saying the name of the party you just mentioned (আপুনি যি দলটোৰ নাম উল্লেখ কৰিছে, সেই নাম ক'ই থাকক\nPartially Question Asked",
+      "Column13": "Mismatch\nNot Audible - No response\nRespondent answer without Prompting\nRespondent answer after Prompting",
+      "Column14": "Yes - No Prompting Done\nRespondent says Modi\nRespondent says Rahul Gandhi\nRespondent says Himanta Biswa Sarma\nRespondent says Shri Sarbananda Sonowal \nRespondent says Shri Tarun Gogoi\nRespondent says BJP\nRespondent says INC\nRespondent says AIUDF\nRespondent says AGP\nRespondent says UPPL\nRespondent says BPF\nRespondent says CPI(M)\nRespondent says CPI\nRespondent says AJP\nRespondent says AITC\nRespondent says RD\nRespondent says CPI(ML)(L)\nRespondent says RD + AJP + Left Front Alliance\nRespondent says NDA Alliance (BJP + AGP + UPPL)",
+      "Column15": "Prompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI\nPrompting CPI(M)\nPrompting AJP\nPrompting AITC\nPrompting RD\nPrompting CPI(ML)(L)\nPrompting RSP\nPrompting BJP & INC\nPrompting BJP & TMC\nPrompting  RD + AJP + Left Front Alliance\nPrompting  NDA Alliance (BJP + AGP + UPPL)\nPrompting more than two Party/Candidate/CM name\nPrompting Shri Tarun Gogoi\nPrompting  Himanta Biswa Sarma\nPrompting Modi\nPrompting Rahul Gandhi\nPrompting Shri Sarbananda Sonowal \nPrompting - Others Party",
+      "Column16": "If Selected as Answer Validation option as (Respondent answer without Prompting) Then Answer  Validation Options 1 should Open\n\nIf Selected as Answer Validation option as (Respondent answer after listening option) Then Answer  Validation Options 2 should Open\n"
+    },
+
+    {
+      "Column1": "যদি আপুনি বিধায়ক হিচাপে নিজৰ নিৰ্বাচিত দলৰ পৰা কোনো নেতাক বাছি ল’ব লগা হয়, তেন্তে আপুনি কাক বাছি ল’ব? [If you had to choose a leader from your chosen party as an MLA, who would you choose?] (vi_mla_choice_followup_for_koibhi)",
+      "Column2": "vi_mla_choice_followup_for_koibhi",
+      "Column3": 0,
+      "Column4": "Yes",
+      "Input": "vi_mla_choice_followup_for_koibhi",
+      "Output": "vi_mla_choice_followup_for_koibhi_question_validation",
+      "Column8": "vi_mla_choice_followup_for_koibhi_validation",
+      "Column9": "vi_mla_choice_followup_for_koibhi_validation_1",
+      "Column10": "vi_mla_choice_followup_for_koibhi_validation_2",
+      "Column11": "vi_mla_choice_followup_for_koibhi_actual",
+      "Validation": "Not Audible - Agent did not ask the question\nAsked Right\nAsked Like - (আপোনাৰ বিধায়ক কোন?(Who is your MLA?)\nAsked Like - (আপোনাৰ বিধায়ক এই ব্যক্তি [ব্যক্তিৰ নাম] নে (Is this person [person's name] your MLA?)\nAsked Like - আপুনি [ব্যক্তিৰ নাম]ক বিধায়ক কৰিবলৈ বিচাৰে নে?(Do you want to make [person's name] an MLA?)\nAsked Like - Will you vote for this party {party name}? তুমি এই দলটোক কংগ্ৰেছ ভোট দিবা নে?\nTell Like - Keep saying the name of the party you just mentioned (আপুনি যি দলটোৰ নাম উল্লেখ কৰিছে, সেই নাম ক'ই থাকক\nPartially Question Asked",
+      "Column13": "Mismatch\nNot Audible - No response\nRespondent answer without Prompting\nRespondent answer after Prompting",
+      "Column14": "Yes - No Prompting Done\nRespondent says Modi\nRespondent says Rahul Gandhi\nRespondent says Himanta Biswa Sarma\nRespondent says Shri Sarbananda Sonowal \nRespondent says Shri Tarun Gogoi\nRespondent says BJP\nRespondent says INC\nRespondent says AIUDF\nRespondent says AGP\nRespondent says UPPL\nRespondent says BPF\nRespondent says CPI(M)\nRespondent says CPI\nRespondent says AJP\nRespondent says AITC\nRespondent says RD\nRespondent says CPI(ML)(L)\nRespondent says RD + AJP + Left Front Alliance\nRespondent says NDA Alliance (BJP + AGP + UPPL)",
+      "Column15": "Prompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI\nPrompting CPI(M)\nPrompting AJP\nPrompting AITC\nPrompting RD\nPrompting CPI(ML)(L)\nPrompting RSP\nPrompting BJP & INC\nPrompting BJP & TMC\nPrompting  RD + AJP + Left Front Alliance\nPrompting  NDA Alliance (BJP + AGP + UPPL)\nPrompting more than two Party/Candidate/CM name\nPrompting Shri Tarun Gogoi\nPrompting  Himanta Biswa Sarma\nPrompting Modi\nPrompting Rahul Gandhi\nPrompting Shri Sarbananda Sonowal \nPrompting - Others Party",
+      "Column16": "If Selected as Answer Validation option as (Respondent answer without Prompting) Then Answer  Validation Options 1 should Open\n\nIf Selected as Answer Validation option as (Respondent answer after listening option) Then Answer  Validation Options 2 should Open\n"
+    },
+
+    {
+      "Column1": "আজি যদি অসমত বিধানসভা (বিধানসভা) নিৰ্বাচন অনুষ্ঠিত হয় তেন্তে কোনটো দলক ভোট দিব? [If assembly (Vidhan Sabha) elections were held in Assam today, which party would you vote for?] DO NOT READ THE OPTIONS [Note:- বিকল্পবোৰ পঢ়িব নালাগে।] (voting_intention_vs_party)",
+      "Column2": "voting_intention_vs_party",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "voting_intention_vs_party",
+      "Output": "voting_intention_vs_party_question_validation",
+      "Column8": "voting_intention_vs_party_validation",
+      "Column11": "voting_intention_vs_party_actual",
+      "Validation": "Not Audible - Agent did not ask the question\nAsked Right\nAsked Like - Will you vote for this party {party name}?তুমি এই দলটোক কংগ্ৰেছ ভোট দিবা নে\nTell Like - Keep saying the name of the party you just mentioned (আপুনি যি দলটোৰ নাম উল্লেখ কৰিছে, সেই নাম ক'ই থাকক।\nAsked with some word Changes\nAsked - different words or in own words\nPartially Question Asked",
+      "Column13": "Yes - No Prompting Done\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI\nPrompting AJP\nPrompting CPI(M)\nPrompting AITC\nPrompting RD\nPrompting CPI(ML)(L)\nPrompting RD + AJP + Left Front Alliance\nPrompting NDA Alliance (BJP + AGP + UPPL)\nPrompting INDIA Alliance\nPrompting more than two Party/Candidate/CM name\nPrompting Himanta Biswa Sarma\nPrompting Modi\nPrompting Rahul Gandhi\nPrompting Shri Sarbananda Sonowal \nPrompting Shri Tarun Gogoi\nPrompting Others"
+    },
+
+    {
+      "Column1": "এতিয়া আমি পূৰ্বৰ নিৰ্বাচন সন্দৰ্ভত কিছু প্ৰশ্ন সুধিম। আপোনাৰ সকলো সঁহাৰি সম্পূৰ্ণ গোপনীয় হৈ থাকিব। ২০২১ চনৰ বিধায়ক আৰু মুখ্যমন্ত্ৰী (বিধান সভা) নিৰ্বাচনত ভোট দিছিল নেকি? [ Now we will ask some questions regarding the previous election. All of your responses will remain completely confidential. Did you vote in the 2021 MLA and Chief Minister (Vidhan Sabha) elections?] (vs_past_voted)",
+      "Column2": "vs_past_voted",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "vs_past_voted",
+      "Output": "vs_past_voted_question_validation",
+      "Column8": "vs_past_voted_validation",
+      "Column11": "vs_past_voted_actual",
+      "Validation": "Not Audible - Agent did not ask the question\nAsked Right\nAsked Like - Did you vote for this party {party name} in the MLA or Chief Minister elections? (আপুনি বিধায়ক বা মুখ্যমন্ত্ৰী নিৰ্বাচনত এই দলটোক {দলের নাম} ভোট দিছিল নে?)\nTell Like - Keep saying the name of the party you just mentioned (আপুনি যি দলটোৰ নাম উল্লেখ কৰিছে, সেই নাম ক'ই থাকক\nAsked with some word Changes\nAsked - different words or in own words\nPartially Question Asked",
+      "Column13": "Yes - No Prompting Done\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI\nPrompting AJP\nPrompting CPI(M)\nPrompting AITC\nPrompting RD\nPrompting CPI(ML)(L)\nPrompting RD + AJP + Left Front Alliance\nPrompting NDA Alliance (BJP + AGP + UPPL)\nPrompting INDIA Alliance\nPrompting more than two Party/Candidate/CM name\nPrompting Himanta Biswa Sarma\nPrompting Modi\nPrompting Rahul Gandhi\nPrompting Shri Sarbananda Sonowal \nPrompting Shri Tarun Gogoi\nPrompting Others"
+    },
+
+    {
+      "Column1": "২০২১ চনৰ বিধায়ক আৰু মুখ্যমন্ত্ৰী (বিধান সভা) নিৰ্বাচনত আপুনি কোনজন প্ৰাৰ্থীক ভোট দিছিল? [Which candidate did you vote for in the 2021 MLA and Chief Minister (Vidhan Sabha) elections?] DO NOT READ THE OPTIONS [Note:- বিকল্পগুলি পড়ুন না] (vs_past_candidate)",
+      "Column2": "vs_past_candidate",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "vs_past_candidate",
+      "Output": "vs_past_candidate_question_validation",
+      "Column8": "vs_past_candidate_validation",
+      "Column11": "vs_past_candidate_actual",
+      "Validation": "Not Audible - Agent did not ask the question\nAsked Right\nAsked Like - Did you vote for the current MLA? (আপুনি বৰ্তমান বিধায়কক ভোট দিছিল নে?\nAsked Like - Did you vote for this person {person's name}? (আপুনি এই ব্যক্তিজনক ৰাহুল ভোট দিছিল নে?\nAsked Like - Did you vote for this party {party name} in the MLA or Chief Minister elections? (আপুনি বিধায়ক বা মুখ্যমন্ত্ৰী নিৰ্বাচনত এই দলটোক {দলের নাম} ভোট দিছিল নে?)\nTell Like - Keep saying the name of the party you just mentioned (আপুনি যি দলটোৰ নাম উল্লেখ কৰিছে, সেই নাম ক'ই থাকক\nAsked with some word Changes\nAsked - different words or in own words\nPartially Question Asked",
+      "Column13": "Yes - No Prompting Done\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI\nPrompting AJP\nPrompting CPI(M)\nPrompting AITC\nPrompting RD\nPrompting CPI(ML)(L)\nPrompting RD + AJP + Left Front Alliance\nPrompting NDA Alliance (BJP + AGP + UPPL)\nPrompting INDIA Alliance\nPrompting more than two Party/Candidate/CM name\nPrompting Himanta Biswa Sarma\nPrompting Modi\nPrompting Rahul Gandhi\nPrompting Shri Sarbananda Sonowal \nPrompting Shri Tarun Gogoi\nPrompting Others"
+    },
+
+    {
+      "Column1": "২০২১ চনৰ বিধায়ক আৰু মুখ্যমন্ত্ৰী (বিধান সভা) নিৰ্বাচনত কোনটো দলক ভোট দিছিল? [Which party did you vote for in the 2021 MLA and Chief Minister (Vidhan Sabha) elections?] DO NOT READ THE OPTIONS [Note:- বিকল্পগুলি পড়ুন না] (vs_past_party)",
+      "Column2": "vs_past_party",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "vs_past_party",
+      "Output": "vs_past_party_question_validation",
+      "Column8": "vs_past_party_validation",
+      "Column11": "vs_past_party_actual",
+      "Validation": "Not Audible - Agent did not ask the question\nAsked Right\nAsked Like - Did you vote for this party {party name} in the MLA or Chief Minister elections? (আপুনি বিধায়ক বা মুখ্যমন্ত্ৰী নিৰ্বাচনত এই দলটোক {দলের নাম} ভোট দিছিল নে?\nTell Like - Keep saying the name of the party you just mentioned (আপুনি যি দলটোৰ নাম উল্লেখ কৰিছে, সেই নাম ক'ই থাকক\nAsked with some word Changes\nAsked - different words or in own words\nPartially Question Asked",
+      "Column13": "Yes - No Prompting Done\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI\nPrompting AJP\nPrompting CPI(M)\nPrompting AITC\nPrompting RD\nPrompting CPI(ML)(L)\nPrompting RD + AJP + Left Front Alliance\nPrompting NDA Alliance (BJP + AGP + UPPL)\nPrompting INDIA Alliance\nPrompting more than two Party/Candidate/CM name\nPrompting Himanta Biswa Sarma\nPrompting Modi\nPrompting Rahul Gandhi\nPrompting Shri Sarbananda Sonowal \nPrompting Shri Tarun Gogoi\nPrompting Others"
+    },
+
+    {
+      "Column1": "২০২৪ চনৰ সংসদ সদস্য (সাংসদ) আৰু প্ৰধানমন্ত্ৰী (লোকসভা) নিৰ্বাচনত ভোটদান কৰিছিল নেকি? [Did you vote in the 2024 Member of Parliament (MP) and Prime Minister (Lok Sabha) elections?] (ls_past_voted)",
+      "Column2": "ls_past_voted",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "ls_past_voted",
+      "Output": "ls_past_voted_question_validation",
+      "Column8": "ls_past_voted_validation",
+      "Column11": "ls_past_voted_actual",
+      "Validation": "Not Audible - Agent did not ask the question\nAsked Right\nAsked Like - Did you vote for this party {party name} in the MP or Prime Minister elections? (আপুনি এমপি বা মুখ্যমন্ত্ৰী নিৰ্বাচনত এই দলটোক {দলের নাম} ভোট দিছিল নে?\nTell Like - Keep saying the name of the party you just mentioned (আপুনি যি দলটোৰ নাম উল্লেখ কৰিছে, সেই নাম ক'ই থাকক।)\nAsked with some word Changes\nAsked - different words or in own words\nPartially Question Asked",
+      "Column13": "Yes - No Prompting Done\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI\nPrompting AJP\nPrompting CPI(M)\nPrompting AITC\nPrompting RD\nPrompting CPI(ML)(L)\nPrompting RD + AJP + Left Front Alliance\nPrompting NDA Alliance (BJP + AGP + UPPL)\nPrompting INDIA Alliance\nPrompting more than two Party/Candidate/CM name\nPrompting Himanta Biswa Sarma\nPrompting Modi\nPrompting Rahul Gandhi\nPrompting Shri Sarbananda Sonowal \nPrompting Shri Tarun Gogoi\nPrompting Others"
+    },
+
+    {
+      "Column1": "২০২৪ চনৰ সংসদ সদস্য (সাংসদ) আৰু প্ৰধানমন্ত্ৰী (লোকসভা) নিৰ্বাচনত আপুনি কোনজন প্ৰাৰ্থীক ভোট দিছিল? [Which candidate did you vote for in the 2024 Member of Parliament (MP) and Prime Minister (Lok Sabha) elections?.] DO NOT READ THE OPTIONS [Note:- বিকল্পগুলি পড়ুন না] (ls_past_candidate)",
+      "Column2": "ls_past_candidate",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "ls_past_candidate",
+      "Output": "ls_past_candidate_question_validation",
+      "Column8": "ls_past_candidate_validation",
+      "Column11": "ls_past_candidate_actual",
+      "Validation": "Not Audible - Agent did not ask the question\nAsked Right\nAsked Like - Did you vote for this party {party name} in the MP or Prime Minister elections? (আপুনি এমপি বা প্রধানমন্ত্রী নিৰ্বাচনত এই দলটোক {দলের নাম} ভোট দিছিল নে)\nAsked Like - Did you vote for the current MP? (আপুনি বৰ্তমান এমপি-জনে ভোট দিছিল নে?\nAsked Like - Did you vote for this person {person's name}? (আপুনি এই ব্যক্তিজনক {ব্যক্তিৰ নাম} ভোট দিছিল নে?\nTell Like - Keep saying the name of the party you just mentioned (আপুনি যি দলটোৰ নাম উল্লেখ কৰিছে, সেই নাম ক'ই থাকক।)\nAsked with some word Changes\nAsked - different words or in own words\nPartially Question Asked",
+      "Column13": "Yes - No Prompting Done\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI\nPrompting AJP\nPrompting CPI(M)\nPrompting AITC\nPrompting RD\nPrompting CPI(ML)(L)\nPrompting RD + AJP + Left Front Alliance\nPrompting NDA Alliance (BJP + AGP + UPPL)\nPrompting INDIA Alliance\nPrompting more than two Party/Candidate/CM name\nPrompting Himanta Biswa Sarma\nPrompting Modi\nPrompting Rahul Gandhi\nPrompting Shri Sarbananda Sonowal \nPrompting Shri Tarun Gogoi\nPrompting Others"
+    },
+
+    {
+      "Column1": "২০২৪ চনৰ সংসদ সদস্য (সাংসদ) আৰু প্ৰধানমন্ত্ৰী (লোকসভা) নিৰ্বাচনত আপুনি কোনটো দলক ভোট দিছিল? [Which party did you vote for in the 2024 Member of Parliament (MP) and Prime Minister (Lok Sabha) elections?] DO NOT READ THE OPTIONS [Note:- বিকল্পগুলি পড়ুন না] (ls_past_party)",
+      "Column2": "ls_past_party",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "ls_past_party",
+      "Output": "ls_past_party_question_validation",
+      "Column8": "ls_past_party_validation",
+      "Column11": "ls_past_party_actual",
+      "Validation": "Not Audible - Agent did not ask the question\nAsked Right\nAsked Like - Did you vote for this party {party name} in the MP or Prime Minister elections? (আপুনি এমপি বা মুখ্যমন্ত্ৰী নিৰ্বাচনত এই দলটোক {দলের নাম} ভোট দিছিল নে?\nTell Like - Keep saying the name of the party you just mentioned (আপুনি যি দলটোৰ নাম উল্লেখ কৰিছে, সেই নাম ক'ই থাকক।)\nAsked with some word Changes\nAsked - different words or in own words\nPartially Question Asked",
+      "Column13": "Yes - No Prompting Done\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI\nPrompting AJP\nPrompting CPI(M)\nPrompting AITC\nPrompting RD\nPrompting CPI(ML)(L)\nPrompting RD + AJP + Left Front Alliance\nPrompting NDA Alliance (BJP + AGP + UPPL)\nPrompting INDIA Alliance\nPrompting more than two Party/Candidate/CM name\nPrompting Himanta Biswa Sarma\nPrompting Modi\nPrompting Rahul Gandhi\nPrompting Shri Sarbananda Sonowal \nPrompting Shri Tarun Gogoi\nPrompting Others"
+    },
+
+    {
+      "Column1": "এতিয়া, আমি আগন্তুক প্ৰশ্নবোৰত বৰ্তমানৰ বিধায়কজনৰ বিষয়ে ক’ম। পুৰণি AC : (AC Name) বিধানসভা সমষ্টিৰ পৰা আপোনাৰ স্থানীয় বিধায়ক (বিধায়কৰ নাম) চিনি পায় নেকি? [ Now, we will talk about the current MLA in the upcoming questions. Do you know your local MLA (MLA Name) from the old AC : (AC Name) Assembly Constituency?] (mla_awareness)",
+      "Column2": "mla_awareness",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "mla_awareness",
+      "Column8": "mla_awareness_validation",
+      "Column11": "mla_awareness_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+
+    {
+      "Column1": "আপোনাৰ স্থানীয় বিধায়ক (বিধায়কৰ নাম) ৰ প্ৰদৰ্শনত আপুনি কিমান সন্তুষ্ট বা অসন্তুষ্ট? [How satisfied or dissatisfied are you with the performance of your local MLA (MLA Name) ?] READ ALL THE OPTION [Note:- সকলো বিকল্প ভালদৰে পঢ়ক] (mla_satisfaction)",
+      "Column2": "mla_satisfaction",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "mla_satisfaction",
+      "Column8": "mla_satisfaction_validation",
+      "Column11": "mla_satisfaction_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+
+    {
+      "Column1": "এতিয়া, আমি আপোনালোকক ৰাজ্য আৰু কেন্দ্ৰীয় চৰকাৰৰ লগতে তেওঁলোকৰ নেতাসকলৰ বিষয়ে কিছু প্ৰশ্ন সুধিম। ৰাজ্যখনৰ বৰ্তমানৰ মুখ্যমন্ত্ৰী শ্ৰীযুত হিমন্ত বিশ্ব শৰ্মাই এতিয়ালৈকে যি কাম কৰিছে তাত আপুনি কিমান সন্তুষ্ট বা অসন্তুষ্ট? [ Now, we will ask you some questions about the state and central governments, as well as their leaders. How satisfied or dissatisfied are you with the work done so far by the current Chief Minister of the state, Shri Himanta Biswa Sarma?] READ ALL THE OPTION [Note:- সকলো বিকল্প ভালদৰে পঢ়ক] (cm_satisfaction)",
+      "Column2": "cm_satisfaction",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "cm_satisfaction",
+      "Column8": "cm_satisfaction_validation",
+      "Column11": "cm_satisfaction_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+
+    {
+      "Column1": "ভাৰতৰ বৰ্তমানৰ প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোডী ডাঙৰীয়াই এতিয়ালৈকে যি কাম কৰিছে তাত আপুনি কিমান সন্তুষ্ট বা অসন্তুষ্ট? [How satisfied or dissatisfied are you with the work done so far by the current Prime Minister of India, Mr. Narendra Modi?] READ ALL THE OPTION [Note:- সকলো বিকল্প ভালদৰে পঢ়ক] (pm_satisfaction)",
+      "Column2": "pm_satisfaction",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "pm_satisfaction",
+      "Column8": "pm_satisfaction_validation",
+      "Column11": "pm_satisfaction_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+
+    {
+      "Column1": "এতিয়া আমি পৰৱৰ্তী প্ৰশ্নত মুখ্যমন্ত্ৰী পদৰ প্ৰতিদ্বন্দ্বীসকলৰ বিষয়ে ক’ম। আজি যদি বিধানসভা (বিধানসভা) নিৰ্বাচন অনুষ্ঠিত হয়, তেন্তে আপুনি কাক মুখ্যমন্ত্ৰী হিচাপে চাব বিচাৰিব? [ Now we will talk about the contenders for the post of chief minister in the next question. If assembly (Vidhan Sabha) elections were held today, whom would you like to see as the Chief Minister?] DO NOT READ THE OPTIONS [Note:- বিকল্পবোৰ পঢ়িব নালাগে।] (cm_choice)",
+      "Column2": "cm_choice",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "cm_choice",
+      "Output": "cm_choice_question_validation",
+      "Column8": "cm_choice_validation",
+      "Column9": "cm_choice_validation_1",
+      "Column10": "cm_choice_validation_2",
+      "Column11": "cm_choice_actual",
+      "Validation": "Not Audible - Agent did not ask the question\nAsked Right\nAsked Like - Your current Chief Minister/CM, him only? আপোনাৰ বৰ্তমান মুখ্যমন্ত্ৰী কে? মাথোঁ তেখেতে নেকি?\nAsked Like - Do you want to see this person {person's name} as Chief Minister/CM? (আপুনি এই ব্যক্তিজনক {ব্যক্তিৰ নাম} মুখ্যমন্ত্ৰী হিচাপে দেখা বিচাৰে নে)\nAsked with some word Changes\nAsked - different words or in own words\nPartially Question Asked",
+      "Column13": "Mismatch\nNot Audible - No response\nRespondent answer without Prompting\nRespondent answer after Prompting",
+      "Column14": "Yes - No Prompting Done\nRespondent says Modi\nRespondent says Rahul Gandhi\nRespondent says Himanta Biswa Sarma\nRespondent says Shri Sarbananda Sonowal \nRespondent says Shri Tarun Gogoi\nRespondent says BJP\nRespondent says INC\nRespondent says AIUDF\nRespondent says AGP\nRespondent says UPPL\nRespondent says BPF\nRespondent says CPI(M)\nRespondent says CPI\nRespondent says AJP\nRespondent says AITC\nRespondent says RD\nRespondent says CPI(ML)(L)\nRespondent says RD + AJP + Left Front Alliance\nRespondent says NDA Alliance (BJP + AGP + UPPL)",
+      "Column15": "Prompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI\nPrompting CPI(M)\nPrompting AJP\nPrompting AITC\nPrompting RD\nPrompting CPI(ML)(L)\nPrompting RSP\nPrompting BJP & INC\nPrompting BJP & TMC\nPrompting  RD + AJP + Left Front Alliance\nPrompting  NDA Alliance (BJP + AGP + UPPL)\nPrompting more than two Party/Candidate/CM name\nPrompting Shri Tarun Gogoi\nPrompting  Himanta Biswa Sarma\nPrompting Modi\nPrompting Rahul Gandhi\nPrompting Shri Sarbananda Sonowal \nPrompting - Others Party",
+      "Column16": "If Selected as Answer Validation option as (Respondent answer without Prompting) Then Answer  Validation Options 1 should Open\nIf Selected as Answer Validation option as (Respondent answer after listening option) Then Answer  Validation Options 2 should Open"
+    },
+
+    {
+      "Column1": "আজি যদি সংসদীয় (লোকসভা) নিৰ্বাচন অনুষ্ঠিত হয় তেন্তে কোনটো দলক ভোট দিব? [If the Parliamentary (Lok Sabha) elections were held today, which party would you vote for?] DO NOT READ THE OPTIONS [Note:- বিকল্পবোৰ পঢ়িব নালাগে।] (voting_intention_ls_party)",
+      "Column2": "voting_intention_ls_party",
+      "Column3": 0,
+      "Column4": "Yes",
+      "Input": "voting_intention_ls_party",
+      "Output": "voting_intention_ls_party_question_validation",
+      "Column8": "voting_intention_ls_party_validation",
+      "Column11": "voting_intention_ls_party_actual",
+      "Validation": "Not Audible - Agent did not ask the question\nAsked Right\nAsked Like - Will you vote for this party {party name}? তুমি এই দলটোক {দলের নাম} ভোট দিবা নে?)\nTell Like - Keep saying the name of the party you just mentioned (আপুনি যি দলটোৰ নাম উল্লেখ কৰিছে, সেই নাম ক'ই থাকক।)\nAsked with some word Changes\nAsked - different words or in own words\nPartially Question Asked",
+      "Column13": "Yes - No Prompting Done\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question\nPrompting BJP\nPrompting INC\nPrompting AIUDF\nPrompting AGP\nPrompting UPPL\nPrompting BPF\nPrompting CPI\nPrompting AJP\nPrompting CPI(M)\nPrompting AITC\nPrompting RD\nPrompting CPI(ML)(L)\nPrompting RD + AJP + Left Front Alliance\nPrompting NDA Alliance (BJP + AGP + UPPL)\nPrompting INDIA Alliance\nPrompting more than two Party/Candidate/CM name\nPrompting Himanta Biswa Sarma\nPrompting Modi\nPrompting Rahul Gandhi\nPrompting Shri Sarbananda Sonowal \nPrompting Shri Tarun Gogoi\nPrompting Others"
+    },
+
+    {
+      "Column1": "Response Style",
+      "Column2": "response_style",
+      "Column4": "Yes",
+      "Column8": "flag_1",
+      "Column13": "One word response across the interview\nOne Word response in political questions\nOne Word response in demography questions\nNo Respondent\nActual Respondent not available\nAll ok"
+    },
+
+    {
+      "Column1": "Mimicry",
+      "Column2": "mimicry",
+      "Column4": "Yes",
+      "Column8": "flag_2",
+      "Column13": "Yes\nNo"
+    },
+
+    {
+      "Column1": "Inconsistent Gender in Interview",
+      "Column2": "inconsistent_gender",
+      "Column4": "Yes",
+      "Column8": "flag_5",
+      "Column13": "Initial interview with one gender but rest interview with opposite gender\nInitial interview with one gender but rest interview with same gender but different respondent\nNA"
+    },
+
+    {
+      "Column1": "Respondent's Age Not Matching Voice",
+      "Column2": "respondent_age",
+      "Column4": "Yes",
+      "Column8": "flag_6",
+      "Column13": "Respondent's Voice matches his age.\nRespondent's Voice doesn't match his age."
+    },
+
+    {
+      "Column1": "Repeated/Similar Voice of Respondents",
+      "Column2": "voice_of_respondents",
+      "Column4": "Yes",
+      "Column8": "flag_7",
+      "Column13": "Yes\nNo"
+    },
+
+    {
+      "Column1": "Rapid/Frequent Responses Without Interruption (Non Political & Political questions Both)",
+      "Column2": "rapid_responses",
+      "Column4": "Yes",
+      "Column8": "flag_8",
+      "Column13": "Yes\nNo"
+    },
+
+    {
+      "Column1": "Group Interview",
+      "Column2": "group_interview",
+      "Column4": "Yes",
+      "Column8": "flag_9",
+      "Column13": "One agent interviews many respondent's voices.\nMany agents interview many respondent's voices.\nMany agents interview a single respondent's voice.\nAll Ok"
+    },
+
+    {
+      "Column1": "Sound",
+      "Column2": "sound",
+      "Column4": "Yes",
+      "Column8": "flag_10",
+      "Column13": "Road Side\nHigh degree of Noise\nSilence\nHouseHold Noise\nSilence cum Car Sound (Only two voice will be there along with Car Sound)\nMinimal Noise"
+    },
+
+    {
+      "Column1": "rapid_questionning",
+      "Column2": "rapid_questionning",
+      "Column4": "Yes",
+      "Column8": "rapid_questionning",
+      "Column13": "Completely Agree\nSomewhat Agree\nSomewhat Disagree\nCompletely Disagree"
+    },
+
+    {
+      "Column1": "convincing_skills",
+      "Column2": "convincing_skills",
+      "Column4": "Yes",
+      "Column8": "convincing_skills",
+      "Column13": "Completely Agree\nSomewhat Agree\nSomewhat Disagree\nCompletely Disagree"
+    },
+
+    {
+      "Column1": "Audio Mute",
+      "Column2": "audio_mute",
+      "Column4": "Yes",
+      "Column8": "audio_mute",
+      "Column13": "No Mute\nRing then Call Mute\nWithout Ring Call Muted\nMute When Phone Number Taken\nMultiple Mute Observed\nMute During Political Question\nLong Duration Mute Observed"
+    },
+
+    {
+      "Column1": "Candidate Managed Fraud",
+      "Column2": "candidate_managed_fraud",
+      "Column4": "Yes",
+      "Column8": "candidate_managed_fraud",
+      "Column13": "Party or candidate's person is helping agents in the sampling দল বা প্ৰাৰ্থীৰ ব্যক্তি ছেম্পলিংত এজেণ্টসকলক সহায় কৰি আছে।\nAgent is asking locals which candidate or party most people here support.এজেণ্টে স্থানীয় মানুহৰ পৰা সুধি আছে যে ইয়াত আটাইতকৈ বেছি মানুহ কোন প্ৰাৰ্থী বা দলৰ সমৰ্থন কৰে!])\nThe agent is asking the respondent to help get more samples for a specific party or candidate.[এজেণ্টে উত্তৰদাতাক ক'লে কোনো নিৰ্দিষ্ট দল বা প্ৰাৰ্থীৰ বাবে অধিক নমুনা সংগ্ৰহ কৰিবলৈ সহায় কৰিব।]\nAll Ok [সকলো ভাল আছে”."
+    },
+
+    {
+      "Column1": "Compromise_party",
+      "Column2": "compromise_party",
+      "Column4": "Yes",
+      "Column8": "compromise_party",
+      "Column13": "Compromised BJP\nCompromised AIUDF\nCompromised INC\nCompromised BPF\nCompromised UPPL\nCompromised AGP\nCompromised JSP\nCompromised AJP\nCompromised CPI(M)\nCompromised  AITC\nCompromised  RD\nCompromised CPI\nCompromised  CPI(ML)(L)\nCompromised NDA Alliance (BJP + AGP + UPPL)\nCompromised INDIA Alliance\nCompromised MGB Alliance\nAll Ok"
+    },
+
+    {
+      "Column1": "Actual voting intention",
+      "Column2": "actual_voting_intention",
+      "Column4": "Yes",
+      "Column8": "actual_voting_intention",
+      "Column13": "AIUDF\nINC\nOthers\nBJP\nBPF\nUPPL\nAGP\nAJP\nCPI(M)\nAITC\nRD\nCPI\nCPI(ML)(L)\nUndecided\nNOTA"
+    },
+    {
+      "Column1": "Question Sequence",
+      "Column2": "question_sequence",
+      "Column4": "Yes",
+      "Column8": "question_sequence",
+      "Column13": "MLA Satisfaction is asking before MLA choice question\nCM Satisfaction is asking before CM Choice\nVI VS is asking before MLA choice question"
+    }
+  ]
+}

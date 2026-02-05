@@ -1,0 +1,828 @@
+{
+  "Column Mapping": [
+    {
+      "Column1": "Question Text",
+      "Column2": "tag",
+      "Column3": "Question Visible",
+      "Column4": "To be audited",
+      "Input": "Input Column from DIU",
+      "Column6": "Question Input From DIU",
+      "Output": "Question Validation Column",
+      "Column8": "Answer  Validation Column",
+      "Column9": "Answer  Validation Column 1",
+      "Column10": "Answer  Validation Column 2",
+      "Column11": "Actual Column",
+      "Validation": "Question Validation Column Options",
+      "Column13": "Answer  Validation Column Options",
+      "Column14": "Answer  Validation Options 1",
+      "Column15": "Answer  Validation Options 2",
+      "Column16": "Condition"
+    },
+   
+    {
+      "Column1": "विधानसभा चुने",
+      "Column2": "ac_name",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "ac_name",
+      "Column8": "ac_name_validation",
+      "Column11": "ac_name_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+    {
+      "Column1": "क्या आप <AC Name> विधानसभा के मतदाता हैं? - क्या आपके पास झारखंड का वोटर ID Card है?",
+      "Column2": "voter_id",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "voter_id",
+      "Output": "voter_id_question_validation",
+      "Column8": "voter_id_validation",
+      "Column9": "voter_id_validation_1",
+      "Column11": "voter_id_actual",
+      "Validation": "Asked Right\n Not Audible - Agent did not ask the question",
+      "Column13": "Yes\nNot Audible - No response \nMismatch",
+      "Column14": "Voter Id not available but age more than 18 yr\nVoter Id not available due to age less than 18 yr\nNot belong to that State/Vidhan Sabha/Lok Sabha\nNot Audible - No response\nNot Audible - Agent did not ask the question",
+      "Column16": "If Mismatch selected in Answer Validation Column Options"
+    },
+    {
+      "remove": "",
+      "Column1": "कृपया उस क्षेत्र के नाम का चयन करें, जहाँ से आप ये सर्वे कर रहे हैं?",
+      "Column2": "locality",
+      "Validation": "Asked Right\n Not Audible - Agent did not ask the question",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "locality",
+      "Column8": "locality_validation",
+      "Column11": "locality_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+
+    {
+      "Column1": "क्या आप इस {{}} क्षेत्र/गाँव में रहते हैं या नहीं?",
+      "Column2": "locality_confirmation",
+      "Column3": 1
+    },
+
+    {
+      "Column1": "आपका नाम क्या है ? (First Name)",
+      "Column2": "first_name",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "full_name",
+      "Column8": "full_name_validation",
+      "Column11": "full_name_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+    {
+      "remove":"",
+      "Column1": "আপনার পদবি কি ? [What is your last name/surname?]",
+      "Column2": "last_name",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "full_name",
+      "Column8": "full_name_validation",
+      "Column11": "full_name_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+    {
+      "Column1": "आपका उपनाम क्या है ? (Surname)",
+      "Column2": "last_name",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "full_name",
+      "Column8": "full_name_validation",
+      "Column11": "full_name_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+    {
+      "Column1": "रेस्पोंडेंट(Respondent) का लिंग भरें  (Do Not Ask) [Note:- इस सवाल को न पूछें।]  ",
+      "Column2": "gender",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "gender",
+      "Column8": "gender_validation",
+      "Column11": "gender_actual",
+      "Validation": " b ",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+    {
+      "Column1": "अपना मोबाइल नंबर बताए  [Note : यदि रेस्पोंडेंट (Respondent) अपना नंबर नहीं देते हैं, तो स्पष्ट करें कि यह सिर्फ हमारे सर्वे के काम की पुष्टि के लिए है और आपका नंबर गोपनीय रखा जाएगा।]",
+      "Column2": "phone_no",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "phone_number",
+      "Column8": "phone_number_validation",
+      "Column11": "phone_number_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+    {
+      "Column1": "आपकी उम्र क्या है? (18 से अधिक उम्र के मतदाताओं की ही आयु भरें)",
+      "Column2": "age",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "age",
+      "Column8": "age_validation",
+      "Column11": "age_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+    {
+      "remove":"",
+      "Column1": "আপনি নিম্নলিখিত কোন জাতির (Caste) অন্তর্ভুক্ত? [Which of the following castes do you belong to?]",
+      "Column2": "caste_obc",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "caste",
+      "Column8": "caste_validation",
+      "Column11": "caste_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+   
+    {
+      "Column1": "আপনি কি {{}} নির্বাচনী এলাকার ভোটার? আপনার কাছে পশ্চিমবঙ্গের ভোটার কার্ড আছে? [Are you a voter of {{}} constituency? Do you have a Voter ID Card of West Bengal?] (voter_id)",
+      "Column2": "voter_id",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "voter_id",
+      "Output": "voter_id_question_validation",
+      "Column8": "voter_id_validation",
+      "Column9":"voter_id_validation_1",
+      "Column11": "voter_id_actual",
+      "Validation": "Asked Right\n Not Audible - Agent did not ask the question",
+      "Column13": "Yes \n Voter Id not available but age more than 18 yr\n Voter Id not available due to age less than 18 yr\n Not belong to that State/Vidhan Sabha/Lok Sabha\n Not Audible - No response\nNot Audible - Agent did not ask the question\nMismatch",
+      "Column14": "Voter Id not available but age more than 18 yr\nVoter Id not available due to age less than 18 yr\nNot belong to that State/Vidhan Sabha/Lok Sabha\nNot Audible - No response\nNot Audible - Agent did not ask the question",
+      "Column16": "If Mismatch selected in Answer Validation Column Options"
+     
+    },
+    {
+      "Column1": "আপনার মতে নিম্নলিখিত সরকারের মধ্যে কোনটি পশ্চিমবঙ্গ বিকাশের জন্য বেশী ভাল কাজ করেছে? [According to you, which of the following governments has done better for the development of West Bengal?]",
+      "Column2": "party_led_development_state",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "party_led_development_state",
+      "Column8": "party_led_development_state_validation",
+      
+      "Column11": "party_led_development_state_actual",
+      "Validation": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question\nPrompting Buddhadeb Bhattacharya's name\nPrompting Mamata Banerjees name\nPrompting- name"
+    
+    },
+    {
+      "Column1": "যেহেতু আপনি কোন প্রার্থীকে ভোট দিয়েছেন মনে করতে পারছেন না, আপনি কি বলতে পারবেন যে আপনি সম্ভবত কোন দলকে ভোট দিয়েছেন? (বা আপনার পরিবারের সদস্য বা প্রতিবেশীরা কোন দলকে ভোট দিয়েছেন?) [Since you can't remember which party you voted for, can you tell us which party you are most likely to have voted for? (Or the party your family members or neighbours might have voted for?)] (ls_past_cant_remember_followup)",
+      "Column2": "ls_past_cant_remember_followup",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "ls_past_cant_remember_followup",
+      "Output": "ls_past_party_question_validation",
+      "Column8": "ls_past_party_validation",
+      "Column11": "ls_past_party_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading -INC\nAsked - Leading -TMC\nAsked - Leading - CPI (M)\nAsked - Leading -BSP\nAsked - Leading -AAP\nAsked - Leading -CPI\nAsked - Leading -NPP\nAsked - Leading -ISF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & INC\nAsked - Leading -INC & TMC\nAsked - Leading -CPI(M) & TMC\nAsked - Leading -Others\nAsked - Leading -more than one party/one candidate",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting INC\nPrompting TMC\nPrompting CPI (M)\nPrompting BSP\nPrompting AAP\nPrompting CPI\nPrompting NPP\nPrompting ISF\nPrompting BJP & TMC\nPrompting BJP & INC\nPrompting INC & TMC\nPrompting CPI(M) & TMC\nPrompting Others\nPrompting more than one party/one candidate"
+    },
+    {
+      "remove":"",
+      "Column1": "আপনি নিম্নলিখিত কোন জাতির (Caste) অন্তর্ভুক্ত? [Which of the following castes do you belong to?]",
+      "Column2": "caste_sc",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "caste",
+      "Column8": "caste_validation",
+      "Column11": "caste_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+    {
+      "Column1": "आपका मूल राज्य कौनसा है?",
+      "Column2": "native_state",
+      "Column3": 0
+    },
+    {
+      "Column1": "आप किस धर्म का पालन करते हैं?",
+      "Column2": "religion",
+      "Column3": 1
+    },
+    {
+      "Column1": "आप निम्न में से किस जाति - वर्ग के हैं? READ ALL THE OPTION [Note:- सभी ऑप्शंस को ध्यान से पढ़े]",
+      "Column2": "category",
+      "Column3": 1
+    },
+    {
+      "Column1": "आप निम्न में से किस जाति के हैं?",
+      "Column2": "caste_gen",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "caste",
+      "Column8": "caste_validation",
+      "Column11": "caste_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+    {
+      "Column1": "आप निम्न में से किस जाति के हैं?",
+      "Column2": "caste_obc",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "caste",
+      "Column8": "caste_validation",
+      "Column11": "caste_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+    {
+      "remove": "",
+      "Column1": "आप निम्न में से किस जनजाति के हैं?",
+      "Column2": "caste_st",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "caste",
+      "Column8": "caste_validation",
+      "Column11": "caste_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+    {
+      "Column1": "आप निम्न में से किस जाति के हैं?",
+      "Column2": "caste_sc",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "caste",
+      "Column8": "caste_validation",
+      "Column11": "caste_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+    {
+      "Column1": "आपके परिवार का मासिक आय क्या है?",
+      "Column2": "monthly_income",
+      "Column3": 0
+    },
+    {
+      "Column1": "आप किस व्यवसाय का पालन करते हैं?",
+      "Column2": "occupation",
+      "Column3": 1
+    },
+    {
+      "Column1": "आने वाले सवालो में आपसे राजनितिक मुद्दों में बात करेंगे। आपके सभी उत्तर पूर्णतः गोपनीय रहेंगे|",
+      "Column2": "helptext_1",
+      "Column3": 0
+    },
+    {
+      "Column1": "आने वाले सवालो में आपसे राजनितिक मुद्दों में बात करेंगे। आपके सभी उत्तर पूर्णतः गोपनीय रहेंगे| आपके और आपके परिवार की कौनसी समस्याएं हैं जो आपके अनुसार 2024 विधानसभा चुनाव का मुद्दा होनी चाहिए? DO NOT READ THE OPTIONS [Note:- ऑप्शंस को मत पढ़िए।] NOTE:- Multiple Choice Questions [इस प्रश्न में एक से अधिक ऑप्शंस चुने जा सकते हैं]",
+      "Column2": "major_problems",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "major_problems",
+      "Column8": "major_problems_validation",
+      "Column11": "major_problems_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+    {
+      "Column1": "झारखंड में पिछले 10 सालों में 2 मुख्यमंत्री रहे हैं, आपके अनुसार कौन से मुख्यमंत्री का कार्यकाल झारखंड के लिए सबसे अच्छा रहा है?",
+      "Column2": "party_led_development_state",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "party_led_development_state",
+      "Output": "party_led_development_state_question_validation",
+      "Column8": "party_led_development_state_validation",
+      "Column9": "party_led_development_state_validation_1",
+      "Column10": "party_led_development_state_validation_2",
+      "Column11": "party_led_development_state_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nRespondent answer without Prompting\nRespondent answer after Prompting",
+      "Column14": "Respondent says modi\nRespondent says Rahul Gandhi\nRespondent says Raghubar Das\nRespondent says Hemant Soren\nRespondent says BJP\nRespondent says JMM\nRespondent says INC\nRespondent says RJD\nRespondent says CPI (M-L)\nRespondent says LJP\nRespondent says NDA Alliance\nRespondent says MGB Alliance",
+      "Column15": "Prompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPromoting BJP & INC\nPromoting BJP & JMM\nPromoting BJP & RJD\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name\nPromoting Raghubar Das\nPromoting Hemant Soren\nPromoting Rahul Gandhi\nPromoting Modi",
+      "Column16": "If Selected as Answer Validation option as (Respondent answer without Prompting) Then Answer  Validation Options 1 should Open\n\nIf Selected as Answer Validation option as (Respondent answer after listening option) Then Answer  Validation Options 2 should Open\n"
+    },
+    {
+      "Column1": "किस राज्य सरकार के कार्यकाल में आपको सबसे ज्यादा आज़ाद और सुरक्षित महसूस हुआ?",
+      "Column2": "muslim_welfare",
+      "Column3": 1
+    },
+    {
+      "remove": "",
+      "Column1": "झारखंड में 2024 के विधानसभा चुनाव के बाद में क्या आप राज्य सरकार में बदलाव देखना चाहते हैं या नहीं?",
+      "Column2": "state_govt_change",
+      "Column3": 0,
+      "Column4": "Yes",
+      "Input": "state_govt_change",
+      "Output": "state_govt_change_question_validation",
+      "Column8": "state_govt_change_validation",
+      "Column9": "state_govt_change_validation_1",
+      "Column10": "state_govt_change_validation_2",
+      "Column11": "state_govt_change_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nRespondent answer without Prompting\nRespondent answer after Prompting",
+      "Column14": "Respondent says modi\nRespondent says Rahul Gandhi\nRespondent says Raghubar Das\nRespondent says Hemant Soren\nRespondent says BJP\nRespondent says JMM\nRespondent says INC\nRespondent says RJD\nRespondent says CPI (M-L)\nRespondent says LJP\nRespondent says NDA Alliance\nRespondent says MGB Alliance",
+      "Column15": "Prompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPromoting BJP & INC\nPromoting BJP & JMM\nPromoting BJP & RJD\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name\nPromoting Raghubar Das\nPromoting Hemant Soren\nPromoting Rahul Gandhi\nPromoting Modi",
+      "Column16": "If Selected as Answer Validation option as (Respondent answer without Prompting) Then Answer  Validation Options 1 should Open\n\nIf Selected as Answer Validation option as (Respondent answer after listening option) Then Answer  Validation Options 2 should Open\n"
+    },
+    { "remove":"",
+    "Column1": "রাজ্য সরকারের পরিবর্তন চাই, পশ্চিমবঙ্গে 2026 সালের বিধানসভা নির্বাচনের পর আপনি কোন দলের সরকার দেখতে চান? [Wanting a change in the state government, which party's government do you want to see after the 2026 Vidhan Sabha elections in West Bengal?] DO NOT READ THE OPTIONS [Note:- ऑप्शंस को मत पढ़िए।] (state_govt_change_party)",
+    "Column2": "state_govt_change_party",
+    "Column3": 0,
+    "Column4": "Yes",
+    "Input": "state_govt_change_party",
+    
+    "Column8": "state_govt_change_party_validation",
+ 
+    "Column11": "state_govt_change_party_actual",
+    
+    "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question\nPrompting BJP\nPrompting INC\nPrompting TMC\nPrompting CPI (M)\nPrompting BSP\nPrompting AAP\nPrompting CPI\nPrompting NPP\nPrompting ISF\nPrompting BJP & TMC\nPrompting BJP & INC\nPrompting INC & TMC\nPrompting CPI(M) & TMC\nPrompting Others\nPrompting more than one party/one candidate"
+  },
+    {
+      "Column1": "झारखंड  में 2024 के विधानसभा चुनाव के बाद आप राज्य में किस पार्टी की सरकार देखना चाहते हैं?",
+      "Column2": "state_govt_change_party",
+      "Column3": 0,
+      "Column4": "Yes",
+      "Input": "state_govt_change_party",
+      "Output": "state_govt_change_party_question_validation",
+      "Column8": "state_govt_change_party_validation",
+      "Column9": "state_govt_change_party_validation_1",
+      "Column10": "state_govt_change_party_validation_2",
+      "Column11": "state_govt_change_party_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nRespondent answer without Prompting\nRespondent answer after Prompting",
+      "Column14": "Respondent says modi\nRespondent says Rahul Gandhi\nRespondent says Raghubar Das\nRespondent says Hemant Soren\nRespondent says BJP\nRespondent says JMM\nRespondent says INC\nRespondent says RJD\nRespondent says CPI (M-L)\nRespondent says LJP\nRespondent says NDA Alliance\nRespondent says MGB Alliance",
+      "Column15": "Prompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPromoting BJP & INC\nPromoting BJP & JMM\nPromoting BJP & RJD\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name\nPromoting Raghubar Das\nPromoting Hemant Soren\nPromoting Rahul Gandhi\nPromoting Modi",
+      "Column16": "If Selected as Answer Validation option as (Respondent answer without Prompting) Then Answer  Validation Options 1 should Open\n\nIf Selected as Answer Validation option as (Respondent answer after listening option) Then Answer  Validation Options 2 should Open\n"
+    },
+    {
+      "Column1": "2024 विधान सभा चुनाव के बाद आप किस पार्टी की सरकार देखना चाहते हैं? DO NOT READ THE OPTIONS [Note:- ऑप्शंस को मत पढ़िए।]",
+      "Column2": "winner_perception_state",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "winner_perception_state",
+      "Output": "winner_perception_state_question_validation",
+      "Column8": "winner_perception_state_validation",
+      "Column11": "winner_perception_state_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPromoting BJP & INC\nPromoting BJP & JMM\nPromoting BJP & RJD\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name"
+    },
+  
+    {
+      "Column1": "helptext_4",
+      "Column2": "helptext_4",
+      "Column3": 0
+    },
+    {
+      "Column1": "नवंबर को होने वाले विधानसभा चुनाव में आप किसे वोट देंगे? DO NOT READ THE OPTIONS [Note:- ऑप्शंस को मत पढ़िए।]",
+      "Column2": "voting_intention_vs_party",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "vs_vote_now",
+      "Output": "vs_vote_now_question_validation",
+      "Column8": "vs_vote_now_validation",
+      "Column11": "vs_vote_now_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPromoting BJP & INC\nPromoting BJP & JMM\nPromoting BJP & RJD\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name"
+    },
+    {
+      "Column1": "अगर विधान सभा चुनाव आते आते आपका मन बदल गया और आप किसी पार्टी को वोट देते हैं तो वह कौनसी पार्टी हो सकती है? DO NOT READ THE OPTIONS [Note:- ऑप्शंस को मत पढ़िए।]",
+      "Column2": "voting_intention_vs_party_later",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "vs_vote_now",
+      "Output": "vs_vote_now_question_validation",
+      "Column8": "vs_vote_now_validation",
+      "Column11": "vs_vote_now_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPromoting BJP & INC\nPromoting BJP & JMM\nPromoting BJP & RJD\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name"
+    },
+    {
+      "Column1": "বিধানসভা উপ-নির্বাচন পদ্ধতিতে আপনার মন যদি পরিবর্তিত হয় এবং আপনাকে বিধানসভার সদস্য (এমএলএ) হিসাবে কোনও নেতাকে বেছে নিতে হয়, তবে আপনি কাকে বেছে নেবেন? [If your mind changes as assembly by-elections approach and you have to choose any leader as Member of Legislative Assembly (MLA), then who will you choose?] (voting_intention_vs_candidate)",
+      "Column2": "voting_intention_vs_candidate_later",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "voting_intention_vs_candidate",
+      "Output": "voting_intention_vs_candidate_question_validation",
+      "Column8": "voting_intention_vs_candidate_validation",
+      "Column11": "voting_intention_vs_candidate_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading -INC\nAsked - Leading -TMC\nAsked - Leading - CPI (M)\nAsked - Leading -BSP\nAsked - Leading -AAP\nAsked - Leading -CPI\nAsked - Leading -NPP\nAsked - Leading -ISF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & INC\nAsked - Leading -INC & TMC\nAsked - Leading -CPI(M) & TMC\nAsked - Leading -Others\nAsked - Leading -more than one party/one candidate",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting INC\nPrompting TMC\nPrompting CPI (M)\nPrompting BSP\nPrompting AAP\nPrompting CPI\nPrompting NPP\nPrompting ISF\nPrompting BJP & TMC\nPrompting BJP & INC\nPrompting INC & TMC\nPrompting CPI(M) & TMC\nPrompting Others\nPrompting more than one party/one candidate"
+    },
+    {
+      "Column1": "বিধানসভা উপ-নির্বাচন ঘনিয়ে আসার মধ্যে আপনি যদি আপনার সিদ্ধান্ত পরিবর্তন করেন এবং আপনি কাউকে ভোট দেন, তাহলে তা কাকে হতে পারে? [If you change your mind by the time the assembly by-elections are approaching and you vote for someone, who could it be?] (voting_intention_vs_party_later)",
+      "Column2": "voting_intention_vs_party_later",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "voting_intention_vs_party_later",
+      "Output": "vs_vote_now_question_validation",
+      "Column8": "vs_vote_now_validation",
+      "Column11": "vs_vote_now_actual",
+     "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading -INC\nAsked - Leading -TMC\nAsked - Leading - CPI (M)\nAsked - Leading -BSP\nAsked - Leading -AAP\nAsked - Leading -CPI\nAsked - Leading -NPP\nAsked - Leading -ISF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & INC\nAsked - Leading -INC & TMC\nAsked - Leading -CPI(M) & TMC\nAsked - Leading -Others\nAsked - Leading -more than one party/one candidate",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting INC\nPrompting TMC\nPrompting CPI (M)\nPrompting BSP\nPrompting AAP\nPrompting CPI\nPrompting NPP\nPrompting ISF\nPrompting BJP & TMC\nPrompting BJP & INC\nPrompting INC & TMC\nPrompting CPI(M) & TMC\nPrompting Others\nPrompting more than one party/one candidate"
+    },
+    {
+      "Column1": "বিধানসভা উপ-নির্বাচন পদ্ধতিতে আপনার মন যদি পরিবর্তিত হয় এবং আপনাকে বিধানসভার সদস্য (এমএলএ) হিসাবে কোনও নেতাকে বেছে নিতে হয়, তবে আপনি কাকে বেছে নেবেন? [If your mind changes as assembly by-elections approach and you have to choose any leader as Member of Legislative Assembly (MLA), then who will you choose?] (voting_intention_vs_alt_candidate)",
+      "Column2": "voting_intention_vs_alt_candidate_later",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "voting_intention_vs_alt_candidate",
+      "Output": "voting_intention_vs_alt_candidate_question_validation",
+      "Column8": "voting_intention_vs_alt_candidate_validation",
+      "Column11": "voting_intention_vs_alt_candidate_actual",
+     "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading -INC\nAsked - Leading -TMC\nAsked - Leading - CPI (M)\nAsked - Leading -BSP\nAsked - Leading -AAP\nAsked - Leading -CPI\nAsked - Leading -NPP\nAsked - Leading -ISF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & INC\nAsked - Leading -INC & TMC\nAsked - Leading -CPI(M) & TMC\nAsked - Leading -Others\nAsked - Leading -more than one party/one candidate",
+       "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting INC\nPrompting TMC\nPrompting CPI (M)\nPrompting BSP\nPrompting AAP\nPrompting CPI\nPrompting NPP\nPrompting ISF\nPrompting BJP & TMC\nPrompting BJP & INC\nPrompting INC & TMC\nPrompting CPI(M) & TMC\nPrompting Others\nPrompting more than one party/one candidate"
+    },
+    {
+      "Column1": "বিধানসভা উপ-নির্বাচন ঘনিয়ে আসার মধ্যে আপনি যদি আপনার সিদ্ধান্ত পরিবর্তন করেন এবং আপনি কাউকে ভোট দেন, তাহলে তা কাকে হতে পারে? [If you change your mind by the time the assembly by-elections are approaching and you vote for someone, who could it be?] (voting_intention_vs_alt_party_later)",
+      "Column2": "voting_intention_vs_alt_party_later",
+      "Column3": 0,
+      "Column4": "Yes",
+      "Input": "voting_intention_vs_alt_party",
+      "Output": "voting_intention_vs_alt_party_question_validation",
+      "Column8": "voting_intention_vs_alt_party_validation",
+      "Column11": "voting_intention_vs_alt_party_actual",
+    "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading -INC\nAsked - Leading -TMC\nAsked - Leading - CPI (M)\nAsked - Leading -BSP\nAsked - Leading -AAP\nAsked - Leading -CPI\nAsked - Leading -NPP\nAsked - Leading -ISF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & INC\nAsked - Leading -INC & TMC\nAsked - Leading -CPI(M) & TMC\nAsked - Leading -Others\nAsked - Leading -more than one party/one candidate",
+       "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting INC\nPrompting TMC\nPrompting CPI (M)\nPrompting BSP\nPrompting AAP\nPrompting CPI\nPrompting NPP\nPrompting ISF\nPrompting BJP & TMC\nPrompting BJP & INC\nPrompting INC & TMC\nPrompting CPI(M) & TMC\nPrompting Others\nPrompting more than one party/one candidate"
+    },
+    {
+      "Column1": "যদি লোকসভা নির্বাচনের আগে আপনার মত পরিবর্তন হয় তবে তখন আপনি কোন দলকে ভোট দেবেন? [If you change your mind by the time the Lok Sabha elections come and you vote for a party, then which party can it be?] (voting_intention_ls_party_later)",
+      "Column2": "voting_intention_ls_party_later",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "voting_intention_ls_party_later",
+      "Output": "voting_intention_ls_party_later_question_validation",
+      "Column8": "voting_intention_ls_party_later_validation",
+      "Column11": "voting_intention_ls_party_later_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading -INC\nAsked - Leading -TMC\nAsked - Leading - CPI (M)\nAsked - Leading -BSP\nAsked - Leading -AAP\nAsked - Leading -CPI\nAsked - Leading -NPP\nAsked - Leading -ISF\nAsked - Leading -BJP & TMC\nAsked - Leading -BJP & INC\nAsked - Leading -INC & TMC\nAsked - Leading -CPI(M) & TMC\nAsked - Leading -Others\nAsked - Leading -more than one party/one candidate",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting INC\nPrompting TMC\nPrompting CPI (M)\nPrompting BSP\nPrompting AAP\nPrompting CPI\nPrompting NPP\nPrompting ISF\nPrompting BJP & TMC\nPrompting BJP & INC\nPrompting INC & TMC\nPrompting CPI(M) & TMC\nPrompting Others\nPrompting more than one party/one candidate"
+    },
+    {
+      "Column1": "कृपया कन्फर्म/स्पष्ट किजिये, आप विधायक के रूप में किसे देखना चाहते हैं ?",
+      "Column2": "candidate_confirmation_party_vs",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "candidate_confirmation_party_vs",
+      "Output": "candidate_confirmation_party_vs_question_validation",
+      "Column8": "candidate_confirmation_party_vs_validation",
+      "Column11": "candidate_confirmation_party_vs_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPromoting BJP & INC\nPromoting BJP & JMM\nPromoting BJP & RJD\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name"
+    },
+    {
+      "Column1": "5 अक्टूबर को होने वाले विधानसभा चुनाव में आप किसको वोट देंगे? DO NOT READ THE OPTIONS [Note:- ऑप्शंस को मत पढ़िए।]",
+      "Column2": "voting_intention_vs_alt_party",
+      "Column3": 0,
+      "Column4": "Yes",
+      "Input": "voting_intention_vs_alt_party",
+      "Output": "voting_intention_vs_alt_party_question_validation",
+      "Column8": "voting_intention_vs_alt_party_validation",
+      "Column11": "voting_intention_vs_alt_party_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPromoting BJP & INC\nPromoting BJP & JMM\nPromoting BJP & RJD\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name"
+    },
+    {
+      "Column1": "अगर विधानसभा चुनाव आते-आते आपका मन बदल जाता है और आपको किसी नेता को विधायक के लिए चुनना हो तो आप किसे चुनेंगे? DO NOT READ THE OPTIONS [Note:- ऑप्शंस को मत पढ़िए।]",
+      "Column2": "voting_intention_vs_alt_party_later",
+      "Column3": 0,
+      "Column4": "Yes",
+      "Input": "voting_intention_vs_alt_party",
+      "Output": "voting_intention_vs_alt_party_question_validation",
+      "Column8": "voting_intention_vs_alt_party_validation",
+      "Column11": "voting_intention_vs_alt_party_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPromoting BJP & INC\nPromoting BJP & JMM\nPromoting BJP & RJD\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name"
+    },
+    {
+      "Column1": "candidate_alt_confirmation_party",
+      "Column2": "candidate_alt_confirmation_party",
+      "Column3": 0
+    },
+    {
+      "remome": "",
+      "Column1": "आप जिस पार्टी को वोट दे रहे हैं, उसे वोट देने का आपका फैसला पक्का है या किसी कारण से चुनाव आते आते बदल भी सकता हैं? Read All The Options [Note:- सभी ऑप्शंस को ध्यान से पढ़े]",
+      "Column2": "voting_intention_confirmation",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "voting_intention_confirmation",
+      "Output": "voting_intention_confirmation_question_validation",
+      "Column8": "voting_intention_confirmation_validation",
+      "Column11": "voting_intention_confirmation_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPromoting BJP & INC\nPromoting BJP & JMM\nPromoting BJP & RJD\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name"
+    },
+    {
+      "Column1": "चुनाव आते आते अगर NDA गठबंधन और महागठबंधन (MGB)/इंडिया (INDIA) गठबंधन के अलावा आपके इलाके/गाँव से कोई अन्य मजबूत उम्मीदवार खड़ा होता है, तो आपके उन्हें वोट देने की कितनी संभावना है?",
+      "Column2": "voting_intention_vs_alt_party_2",
+      "Column3": 0
+    },
+    {
+      "Column1": "चुनाव आते आते अगर NDA गठबंधन और महागठबंधन (MGB)/इंडिया गठबंधन के अलावा आपकी जाति या समुदाय का कोई अन्य मजबूत उम्मीदवार खड़ा होता है, तो आपके उन्हें वोट देने की कितनी संभावना है?",
+      "Column2": "voting_intention_vs_alt_party_3",
+      "Column3": 0
+    },
+    {
+      "Column1": "अब हम पिछले चुनाव को लेकर कुछ सवाल पूछेंगे | आपके सभी उत्तर पूर्णतः गोपनीय रहेंगे |",
+      "Column2": "helptext_3",
+      "Column3": 0
+    },
+    {
+      "Column1": "अब हम पिछले चुनाव को लेकर कुछ सवाल पूछेंगे | आपके सभी उत्तर पूर्णतः गोपनीय रहेंगे | क्या आपने 2019 में हुए विधायक और मुख्यमंत्री वाले चुनाव में वोट दिया था ?",
+      "Column2": "vs_past_voted",
+      "Column3": 1
+    },
+    {
+      "Column1": "2019 में हुए विधायक और मुख्यमंत्री वाले चुनाव में आपने किस प्रत्याशी को वोट दिया था?",
+      "Column2": "vs_past_candidate",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "vs_past_candidate",
+      "Output": "vs_past_candidate_question_validation",
+      "Column8": "vs_past_candidate_validation",
+      "Column11": "vs_past_candidate_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPromoting BJP & INC\nPromoting BJP & JMM\nPromoting BJP & RJD\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name"
+    },
+    {
+      "Column1": "2019 में हुए विधायक और मुख्यमंत्री वाले चुनाव में आपने किस पार्टी को वोट दिया था?",
+      "Column2": "vs_past_party",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "vs_past_party",
+      "Output": "vs_past_party_question_validation",
+      "Column8": "vs_past_party_validation",
+      "Column11": "vs_past_party_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPromoting BJP & INC\nPromoting BJP & JMM\nPromoting BJP & RJD\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name"
+    },
+    {
+      "Column1": "क्योंकि आपको याद नहीं है कि आपने किस पार्टी को वोट दिया था, आपके हिसाब से आपने किस पार्टी को वोट दिया होगा (आपके घरवालों ने, आस पास वालों ने जिस पार्टी को वोट दिया हो)?",
+      "Column2": "vs_past_cant_remember_followup",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "vs_past_party",
+      "Output": "vs_past_party_question_validation",
+      "Column8": "vs_past_party_validation",
+      "Column11": "vs_past_party_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPromoting BJP & INC\nPromoting BJP & JMM\nPromoting BJP & RJD\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name"
+    },
+    {
+      "Column1": "क्या आपने 2024 में हुए सांसद और प्रधानमंत्री वाले चुनाव में वोट दिया था ?",
+      "Column2": "ls_past_voted",
+      "Column3": 1
+    },
+    {
+      "Column1": "2024 में हुए सांसद और प्रधानमंत्री वाले चुनाव में आपने किस प्रत्याशी को वोट दिया था?",
+      "Column2": "ls_past_candidate",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "ls_past_candidate",
+      "Output": "ls_past_candidate_question_validation",
+      "Column8": "ls_past_candidate_validation",
+      "Column11": "ls_past_candidate_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPromoting BJP & INC\nPromoting BJP & JMM\nPromoting BJP & RJD\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name"
+    },
+    {
+      "Column1": "2024 में हुए सांसद और प्रधानमंत्री वाले चुनाव में आपने कौनसी पार्टी को वोट दिया था?.",
+      "Column2": "ls_past_party",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "ls_past_party",
+      "Output": "ls_past_party_question_validation",
+      "Column8": "ls_past_party_validation",
+      "Column11": "ls_past_party_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPromoting BJP & INC\nPromoting BJP & JMM\nPromoting BJP & RJD\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name"
+    },
+    {
+      "Column1": "क्योंकि आपको याद नहीं है कि आपने किस पार्टी को वोट दिया था, आपके हिसाब से आपने किस पार्टी को वोट दिया होगा (आपके घरवालों ने, आस पास वालों ने जिस पार्टी को वोट दिया हो)?",
+      "Column2": "ls_past_cant_remember_followup",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "ls_past_party",
+      "Output": "ls_past_party_question_validation",
+      "Column8": "ls_past_party_validation",
+      "Column11": "ls_past_party_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPromoting BJP & INC\nPromoting BJP & JMM\nPromoting BJP & RJD\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name"
+    },
+    {
+      "Column1": "अब आने वाले सवालों मेँ आपसे विभिन्न सरकारों के कामकाज पर आपकी राय लूंगा | राज्य के वर्तमान मुख्यमंत्री श्री हेमन्त सोरेन के अभी तक के कामकाज से आप कितने संतुष्ट या असंतुष्ट हैं? Read All The Options [Note:- सभी ऑप्शंस को ध्यान से पढ़े]",
+      "Column2": "cm_satisfaction",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "cm_satisfaction",
+      "Column8": "cm_satisfaction_validation",
+      "Column11": "cm_satisfaction_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+    {
+
+      "remove":"",
+      "Column1": "राज्य में झारखंड मुक्ति मोर्चा (JMM) की सरकार के काम काज से आप कितने संतुष्ट या असंतुष्ट हैं? Read All The Options [Note:- सभी ऑप्शंस को ध्यान से पढ़े]",
+      "Column2": "state_govt_satisfaction",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "state_govt_satisfaction",
+      "Column8": "state_govt_satisfaction_validation",
+      "Column11": "state_govt_satisfaction_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+    {
+      "Column1": "देश के वर्तमान प्रधानमंत्री श्री नरेंद्र मोदी के अभी तक के कामकाज से आप कितने संतुष्ट या असंतुष्ट हैं? Read All The Options [Note:- सभी ऑप्शंस को ध्यान से पढ़े]",
+      "Column2": "pm_satisfaction",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "pm_satisfaction",
+      "Column8": "pm_satisfaction_validation",
+      "Column11": "pm_satisfaction_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+    {
+      "remove":"",
+      "Column1": "देश की वर्तमान भाजपा (BJP) की नेतृत्व वाली केन्द्र सरकार के काम काज से आप कितने संतुष्ट या असंतुष्ट हैं?  Read All The Options [Note:- सभी ऑप्शंस को ध्यान से पढ़े]",
+      "Column2": "central_govt_satisfaction",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "central_govt_satisfaction",
+      "Column8": "central_govt_satisfaction_validation",
+      "Column11": "central_govt_satisfaction_actual",
+      "Column13": "Asked Right\nMismatch\nNot Audible - No response\nNot Audible - Agent did not ask the question"
+    },
+    {
+      "Column1": "राज्य और केंद्र सरकार की कौन सी योजना आपको या आपके परिवार के सदस्यों को लाभ मिला है? DO NOT READ THE OPTIONS   NOTE:- Multiple Choice Questions [इस प्रश्न में एक से अधिक ऑप्शंस चुने जा सकते हैं]",
+      "Column2": "satisfactory_scheme_state",
+      "Column3": 0
+    },
+    {
+      "remove":"",
+      "Column1": "अब हम आने वाले सवाल में मुख्यमंत्री पद के दावेदारों के बारे में बात करेंगे | यदि आज विधानसभा चुनाव होते हैं तो आप किसे मुख्यमंत्री के रूप में देखना चाहेंगे? DO NOT READ THE OPTIONS [Note:- ऑप्शंस को मत पढ़िए।]",
+      "Column2": "cm_choice",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "cm_choice",
+      "Output": "cm_choice_question_validation",
+      "Column8": "cm_choice_validation",
+      "Column9": "cm_choice_validation_1",
+      "Column10": "cm_choice_validation_2",
+      "Column11": "cm_choice_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nRespondent answer without Prompting\nRespondent answer after Prompting",
+      "Column14": "Respondent says modi\nRespondent says Rahul Gandhi\nRespondent says Raghubar Das\nRespondent says Hemant Soren\nRespondent says BJP\nRespondent says JMM\nRespondent says INC\nRespondent says RJD\nRespondent says CPI (M-L)\nRespondent says LJP\nRespondent says NDA Alliance\nRespondent says MGB Alliance",
+      "Column15": "Prompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPromoting BJP & INC\nPromoting BJP & JMM\nPromoting BJP & RJD\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name\nPromoting Raghubar Das\nPromoting Hemant Soren\nPromoting Rahul Gandhi\nPromoting Modi",
+      "Column16": "If Selected as Answer Validation option as (Respondent answer without Prompting) Then Answer  Validation Options 1 should Open\n\nIf Selected as Answer Validation option as (Respondent answer after listening option) Then Answer  Validation Options 2 should Open\n"
+    },
+    {
+      "Column1": "यदि आज की तारीख में लोक सभा चुनाव होते हैं तो आप कौनसी पार्टी को वोट देंगे? DO NOT READ THE OPTIONS [Note:- ऑप्शंस को मत पढ़िए।]",
+      "Column2": "voting_intention_ls_party",
+      "Column3": 1,
+      "Column4": "Yes",
+      "Input": "voting_intention_ls_party",
+      "Output": "voting_intention_ls_party_question_validation",
+      "Column8": "voting_intention_ls_party_validation",
+      "Column11": "voting_intention_ls_party_actual",
+      "Validation": "Asked Right\nNot Audible - Agent did not ask the question\nAsked - Leading - BJP\nAsked - Leading - JMM\nAsked - Leading - INC\nAsked - Leading - AJSUP\nAsked - Leading - RJD\nAsked - Leading - CPI (M-L)\nAsked - Leading - NCP\nAsked - Leading - BMUP\nAsked - Leading - CPI(ML)(L)\nAsked - Leading - JKP(N)\nAsked - Leading - JKPP\nAsked - Leading - LJP\nAsked - Leading - BJP & INC\nAsked - Leading - BJP & JMM\nAsked - Leading - BJP & RJD\nAsked - Leading - BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nAsked - Leading - JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nAsked - Leading - Leading more than two Party/Candidate/CM name",
+      "Column13": "Mismatch\nNot Audible - No response\nNo Prompting\nPrompting BJP\nPrompting JMM\nPrompting INC\nPrompting AJSUP\nPrompting RJD\nPrompting CPI (M-L)\nPrompting NCP\nPrompting BMUP\nPrompting CPI(ML)(L)\nPrompting JKP(N)\nPrompting JKPP\nPrompting LJP\nPrompting BJP + AJSUP + JD(U) + LJP(RV) - NDA Alliance\nPrompting JMM + INC + RJD + CPI (ML) (L) - MGB Alliance\nPrompting more than two Party/Candidate/CM name"
+    },
+    {
+      "Column1": "क्या मतदाता (Respondent) को इंटरव्यू में पूछे गए सवालों की जानकारी थी? (Do Not Ask) [Note:- इस सवाल को न पूछें।]",
+      "Column2": "questionnaire_awareness",
+      "Column3": 0
+    },
+    {
+      "Column1": "क्या इंटरव्यू करते वक़्त मतदाता (Respondent) के साथ कोई और दूसरा भी था? (Do Not Ask) [Note:- इस सवाल को न पूछें।]",
+      "Column2": "respondent_companion",
+      "Column3": 0
+    },
+    {
+      "Column1": "क्या इंटरव्यू के दौरान मतदाता (Respondent) ने सारे सवालों के जवाब खुद से दिए? (Do Not Ask) [Note:- इस सवाल को न पूछें।]",
+      "Column2": "respondent_self_response",
+      "Column3": 0
+    },
+ 
+    {
+      "Column1": "Response Style",
+      "Column2": "response_style",
+      "Column4": "Yes",
+      "Column8": "response_style",
+      "Column13": "One word response across the interview\nOne Word response in political questions\nOne Word response in demography questions\nNo Respondent\nActual Respondent not available\nAll Ok"
+    },
+    {
+      "Column1": "Inconsistent Gender in Interview",
+      "Column2": "inconsistent_gender_in_interview",
+      "Column4": "Yes",
+      "Column8": "inconsistent_gender_in_interview",
+      "Column13": "Initial interview with one gender but rest interview with opposite gender\nInitial interview with one gender but rest interview with same gender but different respondent\nOk"
+    },
+    {
+      "Column1": "Respondents age is not matching with his voice",
+      "Column2": "respondents_age_is_not_matching_with_his_voice",
+      "Column4": "Yes",
+      "Column8": "respondents_age_is_not_matching_with_his_voice",
+      "Column13": "Respondent's voice is not matching with his age\nRespondent's voice matching with his age"
+    },
+    {
+      "Column1": "Repeated/Similar Voice of Respondents",
+      "Column2": "repeated_similar_voice_of_respondents",
+      "Column4": "Yes",
+      "Column8": "repeated_similar_voice_of_respondents",
+      "Column13": "Yes\nNo"
+    },
+    {
+      "Column1": "Group Interview",
+      "Column2": "group_interview",
+      "Column4": "Yes",
+      "Column8": "group_interview",
+      "Column13": "One agent interviews many respondent's voices.\nMany agents interview many respondent's voices.\nMany agents interview a single respondent's voice.\nOk"
+    },
+    {
+      "Column1": "Sound",
+      "Column2": "sound",
+      "Column4": "Yes",
+      "Column8": "sound",
+      "Column13": "Road Side\nHigh degree of Noise\nSilence\nHouse Hold Noise\nSilence cum Car Sound (Only two voice will be there along with Car Sound)\nMinimal Noise"
+    },
+    {
+      "Column1": "Mimicry",
+      "Column2": "mimicry",
+      "Column4": "Yes",
+      "Column8": "mimicry",
+      "Column13": "Yes\nNo"
+    },
+    {
+      "Column1": "Audio Inconsistency",
+      "Column2": "audio inconsistency",
+      "Column4": "Yes",
+      "Column8": "audio inconsistency",
+      "Column13": "Neither Respondent's nor Surveyor's voice is there\nOnly Surveyor's Voice Audible\nOnly surveyor & respondent voice are audible\nOverlapping the respondents voice/response\nMore than one interview going on in background\nTwo or more than two Surveyor's voice audible but Conversation is not matching with Questionnaire\nRespondents Voice is low/not audible clearly\nAll Ok "
+    },
+    {
+      "Column1": "rapid_questionning",
+      "Column2": "rapid_questionning",
+      "Column4": "Yes",
+      "Column8": "rapid_questionning",
+      "Column13": "Completely Agree\nSomewhat Agree\nSomewhat Disagree\nCompletely Disagree"
+    },
+    {
+      "Column1": "convincing_skills",
+      "Column2": "convincing_skills",
+      "Column4": "Yes",
+      "Column8": "convincing_skills",
+      "Column13": "Yes\nNo"
+    },
+    {
+      "Column1": "Red Flag",
+      "Column2": "red_flag",
+      "Column4": "Yes",
+      "Column8": "red_flag",
+      "Column13": "Male Participate in female interview\nActual Voter Unavailable\nMultiple Suveys From Same House\nName of MLA/MP Candidate Coming Up Suddenly\nFemale Answering Yes or No\nNot Applicable"
+    },
+   
+    {
+      "remove":"",
+      "Column1": "fraud_interviews",
+      "Column2": "fraud_interviews",
+      "Column4": "Yes",
+      "Column8": "fraud_interviews",
+      "Column13": "Fraud Interview: Surveyors talk to each other and filling the form\nCar Interview: Surveyors talk to each other and filling the form\nMimicry: For achieving target\nProxy Respondent (Details Collected , Voice changes & Phone Calls)\nActual Respondent not available\nBlank Audio: Surveyors filling the form without any interview\nOnly Surveyor audio available: Surveyors filling the form without any interview\nMany agents interview many respondents voices\nMany agents interview a single respondents voice\nNot a Voter\nNot Applicable"
+    },
+    { 
+      "remove":"",
+      "Column1": "Respondent Type",
+    "Column2": "respondent_type",
+    "Column4": "Yes",
+    "Column8": "respondent_type",
+    "Column13":
+      "Fully Politically Aware & Quick to Respond\nPolitically Aware but Hesitant to Share\nPolitically Aware but Won't Share Information\nCommunication Issue: Agent and Respondent Can't Understand Each Other\nNo Politically Aware\nRefused to Answer Political Questions"
+    },
+  
+    
+    {
+      "remove": "",
+      "Column1": "respondent_awareness_1",
+      "Column2": "respondent_awareness_1",
+      "Column4": "Yes",
+      "Column8": "respondent_awareness_1",
+      "Column13": "Wrongly Filled\nCorrectly Filled",
+      "Column17": "If Selects Wrongly Filled\nनहीं (मतदाता एकदम अकेली थी) [Yes (completely aware)]\nहाँ (परन्तु दुसरे लोग मतदाता से थोड़ी दूर थे) [Yes (had some knowledge)]\nहाँ (दुसरे लोग मतदाता का पूरा इंटरव्यू सुन पा रहे थे [No (did not know at all)]"
+    },
+    {
+      "remove":"",
+      "Column1": "respondent_awareness_2",
+      "Column2": "respondent_awareness_2",
+      "Column4": "Yes",
+      "Column8": "respondent_awareness_2",
+      "Column13": "Wrongly Filled\nCorrectly Filled",
+      "Column17": "If Selects Wrongly Filled\nनहीं (मतदाता एकदम अकेली थी) [No (the voter was all alone)]\nहाँ (परन्तु दुसरे लोग मतदाता से थोड़ी दूर थे) [Yes (but others were a little away from the voter)]\nहाँ (दुसरे लोग मतदाता का पूरा इंटरव्यू सुन पा रहे थे [Yes (others were able to hear the voter's entire interview)]"
+    },
+    {
+      "remove":"",
+      "Column1": "respondent_awareness_3",
+      "Column2": "respondent_awareness_3",
+      "Column4": "Yes",
+      "Column8": "respondent_awareness_3",
+      "Column13": "Wrongly Filled\nCorrectly Filled",
+      "Column17": "If Selects Wrongly Filled\nनहीं (सारे जवाब किसी दुसरे ने दिए) [No (all answers were given by someone else)]\nनहीं (कुछ जवाब किसी दुसरे ने दिए) [No (some answers were given by someone else)]\nहाँ (सारे जवाब खुद से दिए))? [Yes (all answers given by myself))?]"
+    },
+    {
+      "Column1": "rating",
+      "Column2": "rating",
+      "Column4": "Yes",
+      "Column8": "rating",
+      "Column13": "1\n2\n3\n4\n5"
+    },
+    {
+      "Column1": "Audio Mute",
+      "Column2": "audio_mute",
+      "Column4": "Yes",
+      "Column8": "audio_mute",
+      "Column13": "No Mute\nRing then Call Mute\nWithout Ring Call Muted\nMute When Phone Number Taken\nMultiple Mute Observed\nMute During Political Question\nLong Duration Mute Observed"
+    }
+  ]
+}
